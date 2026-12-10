@@ -3,13 +3,19 @@
   "sections": [
     {
       "section": "Banner",
-      "count": 8,
+      "count": 11,
       "items": [
         {
           "name": "Maxton Hall: The World Between Us S3",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/09/62147e1d44ff99c566f67376f74d192f.webp",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/62147e1d44ff99c566f67376f74d192f.webp",
           "slug": "maxton-hall-the-world-between-us-english-0EeSENkdKy7",
           "subject_id": "6345447110997328152"
+        },
+        {
+          "name": "Jagun Jagun",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/04/004f84ded70c18d398b8bd25705632df.png",
+          "slug": "EWznF9eihV",
+          "subject_id": null
         },
         {
           "name": "How to Rob a Bank",
@@ -25,9 +31,15 @@
         },
         {
           "name": "The Gallerist",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/07/fcd389dcb94fba0ec3ce15825cad9885.webp",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/07/fcd389dcb94fba0ec3ce15825cad9885.webp",
           "slug": "the-gallerist-Kr8LjAXGZO2",
           "subject_id": "2368923097790663120"
+        },
+        {
+          "name": "🔔🎄Holiday Season",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/03/ad15aab8534f92e5a1ef02850832ca33.webp",
+          "slug": "0wUTPW49tG5",
+          "subject_id": null
         },
         {
           "name": "Trinity",
@@ -46,6 +58,12 @@
           "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/25/2cdc4a0b1dbbf826c97890f4a503bf27.webp",
           "slug": "blade-runner-2099-WbNP50mH9K1",
           "subject_id": "1464123087066202976"
+        },
+        {
+          "name": "Install MovieBox TV on Your TV — Get 7 Days of Premium Free",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/10/22/dcda79c5efa05703e9f572f17996c9ca.jpg",
+          "slug": null,
+          "subject_id": null
         },
         {
           "name": "Get FREE Premium!",
@@ -68,21 +86,21 @@
         },
         {
           "name": "Maxton Hall: The World Between Us [English]",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/29/59705ec93c3c32a8439ce0d64ee8df9e.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/29/59705ec93c3c32a8439ce0d64ee8df9e.jpg",
           "slug": "maxton-hall-the-world-between-us-english-0EeSENkdKy7",
           "subject_id": "6345447110997328152",
           "rating": "7.5"
         },
         {
           "name": "Trinity",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/08/aa8db166fdbe81e813dc51cb238f68da.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/08/aa8db166fdbe81e813dc51cb238f68da.jpg",
           "slug": "trinity-QuqbPL3nE24",
           "subject_id": "3393086452140493080",
           "rating": "5.0"
         },
         {
           "name": "Blade Runner 2099",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/06/550728c3a132dc759784297ca62e6aca.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/06/550728c3a132dc759784297ca62e6aca.jpg",
           "slug": "blade-runner-2099-WbNP50mH9K1",
           "subject_id": "1464123087066202976",
           "rating": "6.3"
@@ -96,14 +114,14 @@
         },
         {
           "name": "MobLand",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/175d81338183b88c3d92a3b09a27d3fa.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/09/175d81338183b88c3d92a3b09a27d3fa.jpg",
           "slug": "mobland-wWHa6Cu6fa5",
           "subject_id": "4335165664987072680",
           "rating": "8.4"
         },
         {
           "name": "The Body",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/08/921b86144a4262d1f59242c732f76168.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/08/921b86144a4262d1f59242c732f76168.jpg",
           "slug": "the-body-swzRnJ8bb14",
           "subject_id": "3373175524922212368",
           "rating": "7.3"
@@ -117,7 +135,7 @@
         },
         {
           "name": "100 Days of Deception",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/29/da61553146e3887c6ccca52465663ca8.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/29/da61553146e3887c6ccca52465663ca8.jpg",
           "slug": "100-days-of-deception-Mw4TijbCJX6",
           "subject_id": "5844444070034161864",
           "rating": "8.5"
@@ -138,7 +156,7 @@
         },
         {
           "name": "12 12 12",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/06/d08e52c9def351d61b1fbd46d9219a21.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/06/d08e52c9def351d61b1fbd46d9219a21.jpg",
           "slug": "12-12-12-gQ2HnAj3ny5",
           "subject_id": "4661791271722305928",
           "rating": "5.6"
@@ -159,28 +177,28 @@
         },
         {
           "name": "Homestead",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/07567ae39ec901428996885524f6b59e.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/26/07567ae39ec901428996885524f6b59e.jpg",
           "slug": "homestead-S3GG89yKSV9",
           "subject_id": "8337262525507141928",
           "rating": "5.8"
         },
         {
           "name": "Yellowjackets",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/17/16af4dadad5ee3c9e214eaa5c877de56.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/17/16af4dadad5ee3c9e214eaa5c877de56.jpg",
           "slug": "yellowjackets-UWnPLjAl7z",
           "subject_id": "475402426686788376",
           "rating": "7.7"
         },
         {
           "name": "Black Doves",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/03/c569509c55fe38ec8a590f5d346dd8f1.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/03/c569509c55fe38ec8a590f5d346dd8f1.jpg",
           "slug": "black-doves-q1qSjQa2eY4",
           "subject_id": "4172487076891558208",
           "rating": "7.2"
         },
         {
           "name": "All's Fair",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/29/db29cbff7549e36171ed42aa070304a5.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/29/db29cbff7549e36171ed42aa070304a5.jpg",
           "slug": "alls-fair-EEiYGeuF4V6",
           "subject_id": "5808429592436162592",
           "rating": "3.7"
@@ -207,21 +225,21 @@
         },
         {
           "name": "Jagun Jagun",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/25/2fbaa3e8344de247fbce56ca77a69bc3.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/25/2fbaa3e8344de247fbce56ca77a69bc3.jpg",
           "slug": "jagun-jagun-SjowWqr5Xq4",
           "subject_id": "3722062946269315024",
           "rating": "4.0"
         },
         {
           "name": "How to Rob a Bank",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/8d61ee0a403ecfe470ad2d2690205501.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/09/8d61ee0a403ecfe470ad2d2690205501.jpg",
           "slug": "how-to-rob-a-bank-oWx3IQopd52",
           "subject_id": "1749212037701322576",
           "rating": "6.4"
         },
         {
           "name": "Klara and the Sun",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/28/9a50b0ba2cea5bacd978a8ee1504611d-s.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/28/9a50b0ba2cea5bacd978a8ee1504611d-s.jpg",
           "slug": "klara-and-the-sun-CHymmgJRPb7",
           "subject_id": "6035328075045421960",
           "rating": "6.4"
@@ -249,7 +267,7 @@
         },
         {
           "name": "Steps",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/85cdaddb663d547951d131e1ef6dce98.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/10/18bb16b648e254020d045a830a557e66.jpg",
           "slug": "steps-qJ0VewZNhVa",
           "subject_id": "9168495427082149592",
           "rating": "6.7"
@@ -263,21 +281,21 @@
         },
         {
           "name": "Way of the Warrior Kid",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/18/49d1063958eaba34e3ab6664324460ed.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/18/49d1063958eaba34e3ab6664324460ed.jpg",
           "slug": "way-of-the-warrior-kid-8gSDs3DajE6",
           "subject_id": "5581465553593585576",
           "rating": "6.5"
         },
         {
           "name": "The Mosquito Bowl",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/03/1397fdef852c2d488a4dd701852d706e.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/03/1397fdef852c2d488a4dd701852d706e.jpg",
           "slug": "the-mosquito-bowl-cwvwTff8Qda",
           "subject_id": "8580358508758065048",
           "rating": "6.7"
         },
         {
           "name": "Breeder",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/17/239554840202b55e4b054b13aaffdd97.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/17/239554840202b55e4b054b13aaffdd97.jpg",
           "slug": "breeder-6TS0gDm94r9",
           "subject_id": "7920101970088969040",
           "rating": "6.7"
@@ -291,7 +309,7 @@
         },
         {
           "name": "Guarding Stars ",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/06/ef68973d8a6099f442cffae859716040.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/436a57f0592bfb4c828a4354cc6c7f70.jpg",
           "slug": "guarding-stars-8MitVwcX3v5",
           "subject_id": "4617010019622704664",
           "rating": "6.1"
@@ -305,7 +323,7 @@
         },
         {
           "name": "Street Fighter",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/05/9110ba68b1df3166e39ce34b03792cb8.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/05/9110ba68b1df3166e39ce34b03792cb8.jpg",
           "slug": "street-fighter-2DhSc6ZNzf1",
           "subject_id": "1050173597374890184",
           "rating": "5.9"
@@ -324,6 +342,13 @@
           "rating": "6.9"
         },
         {
+          "name": "CRACKS IN LOVE",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/09/7cb04f280f509b15e3b12bc96b151e77.jpg",
+          "slug": "cracks-in-love-wWf2AxXBJV6",
+          "subject_id": "5817369114817582776",
+          "rating": "0"
+        },
+        {
           "name": "OTHER HALF OF MY HEART",
           "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/08/650af6922edd2544378b29bf67c765d9.jpg",
           "slug": "other-half-of-my-heart-Ox0s6iJeML6",
@@ -332,7 +357,7 @@
         },
         {
           "name": "A BROKEN HEART",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/07/ccdafcd2a3f15a278accaa310904d2bf.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/07/ccdafcd2a3f15a278accaa310904d2bf.jpg",
           "slug": "a-broken-heart-CpDSFyTB8N8",
           "subject_id": "7379592344079069104",
           "rating": "0"
@@ -367,7 +392,7 @@
         },
         {
           "name": "WHEN THE CRADLE FALLS",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/30/d0621314cd202fe47956fc576a4ef152.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/30/d0621314cd202fe47956fc576a4ef152.jpg",
           "slug": "when-the-cradle-falls-GPl1CmHlnZ",
           "subject_id": "830860518784135088",
           "rating": "0"
@@ -388,14 +413,14 @@
         },
         {
           "name": "WHEN A WOMAN RISES",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/29/1a23ac06ddf61835468b6e6a9dc7f620.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/29/1a23ac06ddf61835468b6e6a9dc7f620.jpg",
           "slug": "when-a-woman-rises-y1ebrS41l83",
           "subject_id": "2630783730880769968",
           "rating": "0"
         },
         {
           "name": "THE KING - CONCLUDING PART",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/28/65634d59c6bebab681d89b86c80e18b7.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/28/65634d59c6bebab681d89b86c80e18b7.jpg",
           "slug": "the-king-concluding-part-kyiQr9ZFAl6",
           "subject_id": "5328083116152478280",
           "rating": "0"
@@ -409,7 +434,7 @@
         },
         {
           "name": "A CHRISTMAS FAIRYTALE",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/27/39e99856acb839260b9a40e7c5e07cce.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/27/39e99856acb839260b9a40e7c5e07cce.jpg",
           "slug": "a-christmas-fairytale-mHSULhsTcH3",
           "subject_id": "3102808195853612520",
           "rating": "0"
@@ -430,30 +455,23 @@
         },
         {
           "name": "HER MAJESTY  -  A HEAVY BURDEN IS SUDDENLY PLACED ON THE CROWN",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/26/ca1e239db3e1b8f25ea0de02b7e3055f.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/26/ca1e239db3e1b8f25ea0de02b7e3055f.jpg",
           "slug": "her-majesty-a-heavy-burden-is-suddenly-placed-on-the-crown-avVcW9mkeo",
           "subject_id": "328018529591124752",
           "rating": "0"
         },
         {
           "name": "When Silence Sings",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/26/da40df4f55e7526eaeecf2980fcbdff0.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/26/da40df4f55e7526eaeecf2980fcbdff0.jpg",
           "slug": "when-silence-sings-omDJzp37z83",
           "subject_id": "2633861538804919280",
           "rating": "0"
         },
         {
           "name": "NO WAY OUT",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/24/ccaff3178989308db4ac613ed66c2f18.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/24/ccaff3178989308db4ac613ed66c2f18.jpg",
           "slug": "no-way-out-y94zeXSimy4",
           "subject_id": "3822328398911885896",
-          "rating": "0"
-        },
-        {
-          "name": "GUILTY OF LOVE",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/22/517cc127a45aa8144046de77308250d6.jpg",
-          "slug": "guilty-of-love-M4ytmFRJrL9",
-          "subject_id": "8195994064303574472",
           "rating": "0"
         }
       ]
@@ -471,70 +489,70 @@
         },
         {
           "name": "Cyberpunk: Edgerunners",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/12/3f5e1147f2036a4e717d93363d26a685.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/10/12/3f5e1147f2036a4e717d93363d26a685.jpg",
           "slug": "cyberpunk-edgerunners-Wl8UpVsa63a",
           "subject_id": "8434951818110719008",
           "rating": "8.3"
         },
         {
           "name": "Bass x Machina",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/29/500c74c84d0f4405421bc6b08c0b3417.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/09/29/500c74c84d0f4405421bc6b08c0b3417.jpg",
           "slug": "bass-x-machina-kqaGKmDERC6",
           "subject_id": "5561920610202175512",
           "rating": "6.1"
         },
         {
           "name": "Haunted Hotel",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/18/47549373a0042d5914c250ca2f45b8e1.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/18/47549373a0042d5914c250ca2f45b8e1.jpg",
           "slug": "haunted-hotel-ggCswRtSQG6",
           "subject_id": "5615899379073795400",
           "rating": "7.8"
         },
         {
           "name": "Helluva Boss",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/ae769845b36f0ce991997b2e36541a9d.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/10/dbab70fc714b0da94cbdcaaa6ba4b53b.jpg",
           "slug": "helluva-boss-4sTlB0UZtLa",
           "subject_id": "9035786589275865040",
           "rating": "7.9"
         },
         {
           "name": "Get Jiro!",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/08/30/fb2a42b344a8f40eafb98acaaae3b16d.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/08/30/fb2a42b344a8f40eafb98acaaae3b16d.jpg",
           "slug": "get-jiro-SncqL1g2gF3",
           "subject_id": "3076420041341031160",
           "rating": "7.1"
         },
         {
           "name": "Batman: Caped Crusader",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/02/02369d02811a0f9a1e55da08e38db9ab.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/02/02369d02811a0f9a1e55da08e38db9ab.jpg",
           "slug": "batman-caped-crusader-Sxx7RwAxvE2",
           "subject_id": "2226969025052033872",
           "rating": "7.2"
         },
         {
           "name": "The Legend of Vox Machina",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/29/8c39389e7d58d18844caec3a8d5eacdb.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/29/8c39389e7d58d18844caec3a8d5eacdb.jpg",
           "slug": "the-legend-of-vox-machina-SPQ6Bv09df3",
           "subject_id": "2723824540651508768",
           "rating": "8.4"
         },
         {
           "name": "Rick and Morty",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/16/e33e2c5691a0a458399e4d3be78a09a0.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/16/e33e2c5691a0a458399e4d3be78a09a0.jpg",
           "slug": "rick-and-morty-aPze2KlOcN2",
           "subject_id": "2344713369481008160",
           "rating": "9.0"
         },
         {
           "name": "Regular Show: Lost Tapes",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/03/28/7738ebb37704fec13df0b441d7f0ec25.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/03/28/7738ebb37704fec13df0b441d7f0ec25.jpg",
           "slug": "regular-show-lost-tapes-4Yv5kXVd45",
           "subject_id": "68607866105644672",
           "rating": "6.9"
         },
         {
           "name": "Among Us",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/afcbd6a59d65b65488513b91c14838e4.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/26/afcbd6a59d65b65488513b91c14838e4.jpg",
           "slug": "among-us-s6SfCgDyMs8",
           "subject_id": "7104035640639384080",
           "rating": "8.0"
@@ -548,7 +566,7 @@
         },
         {
           "name": "Mating Season",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/27/f91709f99ddf66caccc552d28578d10d.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/27/f91709f99ddf66caccc552d28578d10d.jpg",
           "slug": "mating-season-EevJRYdiaR3",
           "subject_id": "3237611268840772784",
           "rating": "6.5"
@@ -562,7 +580,7 @@
         },
         {
           "name": "Devil May Cry",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/05/06/e275fe6d3c9002246ca2bd151b91ba6f.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/05/06/e275fe6d3c9002246ca2bd151b91ba6f.jpg",
           "slug": "devil-may-cry-yj5MILo3c2",
           "subject_id": "29706226128880560",
           "rating": "7.4"
@@ -589,21 +607,21 @@
       "items": [
         {
           "name": "The Witcher",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/05/da575db7df0dda9c488b1974d13efdf9.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/05/da575db7df0dda9c488b1974d13efdf9.jpg",
           "slug": "the-witcher-qdCxXLAl8y4",
           "subject_id": "3819281169544270880",
           "rating": "7.8"
         },
         {
           "name": "The Pendragon Cycle: Rise of the Merlin",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/24/6014cfa5bea17eb3706f87a0670d3be1.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/e68a4c792fcdac0a729fd417b0707348.jpg",
           "slug": "the-pendragon-cycle-rise-of-the-merlin-sq4QXvFLPq5",
           "subject_id": "4559764298909865576",
           "rating": "6.3"
         },
         {
           "name": "The Sandman",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/29/5beee2f69f7ae66cabef8c4335610bae.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/29/5beee2f69f7ae66cabef8c4335610bae.jpg",
           "slug": "the-sandman-48fHwaUTnf3",
           "subject_id": "2726173097488438040",
           "rating": "7.6"
@@ -617,63 +635,63 @@
         },
         {
           "name": "Outlander",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/07/ee99519967817e1d7830675af0c10ce9.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/10/1e5db2588ea3793e5961028849024a6a.jpg",
           "slug": "outlander-MMYLF0LrATa",
           "subject_id": "9145491416351658776",
           "rating": "8.3"
         },
         {
           "name": "Lucifer",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/27/9fd9113b6be06b254bef10a8bea06eb1.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/27/9fd9113b6be06b254bef10a8bea06eb1.jpg",
           "slug": "lucifer-UQASHYbVPB2",
           "subject_id": "2190807691784770592",
           "rating": "8.0"
         },
         {
           "name": "Once Upon a Time",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/27/2ad12e181b9a6ff5e9899fc3c34dd0d3.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/27/2ad12e181b9a6ff5e9899fc3c34dd0d3.jpg",
           "slug": "once-upon-a-time-CPejvbIXcT6",
           "subject_id": "5783166321533800240",
           "rating": "7.7"
         },
         {
           "name": "One Piece [netflix]",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/27/2cadcc74c9561b7699b869a747b2d922.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/09/853e001105907bfad9f238fb75c95786.jpg",
           "slug": "one-piece-netflix-qL3bmkP9Rr1",
           "subject_id": "1216407338207298384",
           "rating": "8.3"
         },
         {
           "name": "Teen Wolf",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/27/8c2361ea97cd52332b9540a731ee26d3.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/27/8c2361ea97cd52332b9540a731ee26d3.jpg",
           "slug": "teen-wolf-wKJrLSqXnC1",
           "subject_id": "1358939779294970704",
           "rating": "7.7"
         },
         {
           "name": "Wednesday",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/ba6a242da09b5e1f7051b3f068e91f6f.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/10/126ec87c2dcfb8159d4867f522c2f54e.jpg",
           "slug": "wednesday-urChTxajYKa",
           "subject_id": "9028867555875774472",
           "rating": "8.0"
         },
         {
           "name": "The Acolyte",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/79e3cb9db74fedc1fe4d039460a7ca43.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/09/79e3cb9db74fedc1fe4d039460a7ca43.jpg",
           "slug": "the-acolyte-YiuUiL7ygd2",
           "subject_id": "1858194474363405136",
           "rating": "4.3"
         },
         {
           "name": "Wednesday [Hindi]",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/09/ee30ff2dcc07c1d34f635a3d59128600.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/10/bbd15fdd6ebe9ebd3bd894656b447f7e.jpg",
           "slug": "wednesday-hindi-kIx7IplYsG1",
           "subject_id": "1414183037004383720",
           "rating": "8.0"
         },
         {
           "name": "Shadow and Bone",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/27/addcdf2bd69e5b2e7415a9c7b053c9b3.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/27/addcdf2bd69e5b2e7415a9c7b053c9b3.jpg",
           "slug": "shadow-and-bone-4eavUoepm63",
           "subject_id": "2604012957596013336",
           "rating": "7.5"
@@ -686,14 +704,14 @@
       "items": [
         {
           "name": "Friends",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/27/b2da364a48d800a3b603df85c7b60813.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/27/b2da364a48d800a3b603df85c7b60813.jpg",
           "slug": "friends-QqM8Vz4IoH",
           "subject_id": "587490095175978800",
           "rating": "8.9"
         },
         {
           "name": "Abbott Elementary",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/09/069e1c9bf5d5eba80dbe08e188612255.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/10/09/069e1c9bf5d5eba80dbe08e188612255.jpg",
           "slug": "abbott-elementary-YCa5ncz0NK",
           "subject_id": "633406645644710944",
           "rating": "8.2"
@@ -714,7 +732,7 @@
         },
         {
           "name": "Malcolm in the Middle: Life's Still Unfair",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/12/4e8218c8929c64303775c86e9c084297.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/12/4e8218c8929c64303775c86e9c084297.jpg",
           "slug": "malcolm-in-the-middle-lifes-still-unfair-elV8YEzOwd7",
           "subject_id": "6058242675831100744",
           "rating": "6.8"
@@ -728,21 +746,21 @@
         },
         {
           "name": "Seinfeld",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/27/b131bbb03b54754b5c87f1878d6b790c.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/27/b131bbb03b54754b5c87f1878d6b790c.jpg",
           "slug": "seinfeld-Cj4bpwGBte8",
           "subject_id": "6910378716694994952",
           "rating": "8.9"
         },
         {
           "name": "Arrested Development",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/27/a00d07519f93dc9fc97b2758da0fe5f0.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/27/a00d07519f93dc9fc97b2758da0fe5f0.jpg",
           "slug": "arrested-development-Q6iR3bZhv45",
           "subject_id": "4257477061197054424",
           "rating": "8.6"
         },
         {
           "name": "Everybody Hates Chris",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/27/ae5f19c63daeffa1f585ee0ea5d8cb31.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/27/ae5f19c63daeffa1f585ee0ea5d8cb31.jpg",
           "slug": "everybody-hates-chris-kINUTjuEKi4",
           "subject_id": "3611051252987085648",
           "rating": "7.6"
@@ -763,7 +781,7 @@
         },
         {
           "name": "The Neighborhood",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/15/e536d26037486884f08c7d571b3c8d45.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/15/e536d26037486884f08c7d571b3c8d45.jpg",
           "slug": "the-neighborhood-2lu6GjEFNc4",
           "subject_id": "3530487843439137824",
           "rating": "6.8"
@@ -804,21 +822,21 @@
         },
         {
           "name": "Sterling Point",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/17/acf582c2c62e576607910237c80c06e2.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/17/acf582c2c62e576607910237c80c06e2.jpg",
           "slug": "sterling-point-MaXarsHFNM3",
           "subject_id": "3178523771661606824",
           "rating": "7.4"
         },
         {
           "name": "The Map of Longing [English]",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/06/2339ba239c9e0df912617f4c24ca83be.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/06/2339ba239c9e0df912617f4c24ca83be.jpg",
           "slug": "the-map-of-longing-english-uj0yFVFuLF1",
           "subject_id": "1404689929308986712",
           "rating": "6.8"
         },
         {
           "name": "Elle",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/25/098e2f5f92c1c62b2d08d523e17394b9.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/25/098e2f5f92c1c62b2d08d523e17394b9.jpg",
           "slug": "elle-i5sK2nsEnT5",
           "subject_id": "4946200887917172616",
           "rating": "6.9"
@@ -853,7 +871,7 @@
         },
         {
           "name": "Heartbreak High",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/08/18/8a9a93e66e561a43d1e6c787dbea7a8d.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/08/18/8a9a93e66e561a43d1e6c787dbea7a8d.jpg",
           "slug": "heartbreak-high-w4yxetH58G9",
           "subject_id": "8124018725868688152",
           "rating": "7.7"
@@ -867,7 +885,7 @@
         },
         {
           "name": "Heated Rivalry",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/07/31/a27c1fa41c42d388fa5db2fa62c1478c.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/07/31/a27c1fa41c42d388fa5db2fa62c1478c.jpg",
           "slug": "heated-rivalry-AgDCIMQVFY8",
           "subject_id": "7535775794330062000",
           "rating": "8.7"
@@ -888,21 +906,21 @@
         },
         {
           "name": "Ginny & Georgia",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/26/946751160c6c4988e51fa237adb2eef2.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/946751160c6c4988e51fa237adb2eef2.jpg",
           "slug": "ginny-and-georgia-KHAfHuS4M12",
           "subject_id": "1702633325145248800",
           "rating": "7.5"
         },
         {
           "name": "Never Have I Ever",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/48e1c960eb00b2b3e8cb6f82911319f8.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/26/48e1c960eb00b2b3e8cb6f82911319f8.jpg",
           "slug": "never-have-i-ever-Gl2rFTuhWe5",
           "subject_id": "4398741389568267296",
           "rating": "7.8"
         },
         {
           "name": "Motorheads",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/20ce4aa9f12b0a19ae134307b8a71021.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/26/20ce4aa9f12b0a19ae134307b8a71021.jpg",
           "slug": "motorheads-KxHZAdMtDf2",
           "subject_id": "1890275159739713040",
           "rating": "7.6"
@@ -915,14 +933,14 @@
       "items": [
         {
           "name": "The Man with the Bag",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/01/a52b100b9f0ba20ac359002ac0b219bf.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/01/a52b100b9f0ba20ac359002ac0b219bf.jpg",
           "slug": "the-man-with-the-bag-AywZ3yvTTU5",
           "subject_id": "4966777862557782312",
           "rating": "6.2"
         },
         {
           "name": "In a Holidaze",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/26/694b6fa636add609f2fa839b593c4b53.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/26/694b6fa636add609f2fa839b593c4b53.jpg",
           "slug": "in-a-holidaze-idAmCZNkzk8",
           "subject_id": "6992851833522117912",
           "rating": "6.6"
@@ -936,7 +954,7 @@
         },
         {
           "name": "Holiday Ever After: A Disney World Wish Come True",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/29/2c3efca7c7456756ef7d1e6cd0116ac4.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/29/2c3efca7c7456756ef7d1e6cd0116ac4.jpg",
           "slug": "holiday-ever-after-a-disney-world-wish-come-true-mpfVRyOsO43",
           "subject_id": "2583064926235378728",
           "rating": "7.1"
@@ -957,7 +975,7 @@
         },
         {
           "name": "Guarding Stars ",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/06/ef68973d8a6099f442cffae859716040.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/436a57f0592bfb4c828a4354cc6c7f70.jpg",
           "slug": "guarding-stars-8MitVwcX3v5",
           "subject_id": "4617010019622704664",
           "rating": "6.1"
@@ -1005,35 +1023,35 @@
         },
         {
           "name": "Peacemaker",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/4430baa2a74fc07f2e66df87a778fd2a.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/26/4430baa2a74fc07f2e66df87a778fd2a.jpg",
           "slug": "peacemaker-mpXuq5gyju",
           "subject_id": "410381707066627104",
           "rating": "8.3"
         },
         {
           "name": "Ironheart",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/06/4b15da8c58af7eb0e0d1a0287d47b595.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/06/4b15da8c58af7eb0e0d1a0287d47b595.jpg",
           "slug": "ironheart-uB7agjeorB5",
           "subject_id": "4703349546003449600",
           "rating": "4.5"
         },
         {
           "name": "Eyes of Wakanda",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/21/5f38df8d8d1b655fb09542c8ebb5ee52.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/21/5f38df8d8d1b655fb09542c8ebb5ee52.jpg",
           "slug": "eyes-of-wakanda-mh9RJ57XC21",
           "subject_id": "874878641094775072",
           "rating": "6.2"
         },
         {
           "name": "Agatha All Along",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/b1bd80a6bb1d50e7a23a0e8cc933e443.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/09/b1bd80a6bb1d50e7a23a0e8cc933e443.jpg",
           "slug": "agatha-all-along-uFV84f1U822",
           "subject_id": "1707616906695296080",
           "rating": "7.2"
         },
         {
           "name": "The Penguin",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/18/b1dbd35258a8848efb726362fc4a02a9.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/18/b1dbd35258a8848efb726362fc4a02a9.jpg",
           "slug": "the-penguin-2Tf1sEn9Kk3",
           "subject_id": "2798716511383421320",
           "rating": "8.6"
@@ -1054,42 +1072,42 @@
         },
         {
           "name": "Constantine",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/27/cbdb1f69830b01346a930c9d106064f5.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/27/cbdb1f69830b01346a930c9d106064f5.jpg",
           "slug": "constantine-6Fbsxq5ZCB",
           "subject_id": "509384253029924816",
           "rating": "7.5"
         },
         {
           "name": "Runaways",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2022/09/07/43ebe48a0accf23d9f232a34c23b4e80.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2022/09/07/43ebe48a0accf23d9f232a34c23b4e80.jpg",
           "slug": "runaways-gYE4VwKe4Q1",
           "subject_id": "1544153172271320872",
           "rating": "6.9"
         },
         {
           "name": "Lucifer",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/27/9fd9113b6be06b254bef10a8bea06eb1.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/27/9fd9113b6be06b254bef10a8bea06eb1.jpg",
           "slug": "lucifer-UQASHYbVPB2",
           "subject_id": "2190807691784770592",
           "rating": "8.0"
         },
         {
           "name": "DC's Legends of Tomorrow",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/27/a613ba8c6c5531ec8afb1135f7ae134f.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/27/a613ba8c6c5531ec8afb1135f7ae134f.jpg",
           "slug": "dcs-legends-of-tomorrow-C9Tfo5Y1ZL2",
           "subject_id": "2328167480419570456",
           "rating": "6.7"
         },
         {
           "name": "She-Hulk: Attorney at Law",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/664b1b8123cbb0e2a2bb1dec35c54bb7.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/26/664b1b8123cbb0e2a2bb1dec35c54bb7.jpg",
           "slug": "she-hulk-attorney-at-law-iBMdmfXN0P2",
           "subject_id": "2369166069996082208",
           "rating": "5.2"
         },
         {
           "name": "Shadowhunters: The Mortal Instruments",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/27/f4bde278e614ca07fe9d649e2e72f441.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/27/f4bde278e614ca07fe9d649e2e72f441.jpg",
           "slug": "shadowhunters-the-mortal-instruments-WpszPEC8v33",
           "subject_id": "2565308269250102096",
           "rating": "6.5"
@@ -1102,21 +1120,21 @@
       "items": [
         {
           "name": "Fool in Love",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/08/c7670049cec0efe7183bb0351b149d56.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/10/08/c7670049cec0efe7183bb0351b149d56.jpg",
           "slug": "fool-in-love-OHf7REWtbW2",
           "subject_id": "2466256951248831984",
           "rating": "7.0"
         },
         {
           "name": "The Grim Lover",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/30/570b5af59a7658c2dbbe406d188518cd.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/30/570b5af59a7658c2dbbe406d188518cd.jpg",
           "slug": "the-grim-lover-yJMqhAvTtk",
           "subject_id": "277269076836241096",
           "rating": "6.5"
         },
         {
           "name": "Mr. Fanboy",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/3e00ec0d05e1ca5e146250f440a7e88f.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/26/3e00ec0d05e1ca5e146250f440a7e88f.jpg",
           "slug": "mr-fanboy-E6DHbmxYT48",
           "subject_id": "6780765170550952464",
           "rating": "6.4"
@@ -1130,7 +1148,7 @@
         },
         {
           "name": "Police in Love",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/25/a2c62cd200ca0acaab976754827be03f.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/10/25/a2c62cd200ca0acaab976754827be03f.jpg",
           "slug": "police-in-love-4m6Rc0uTpD8",
           "subject_id": "7247995197891003528",
           "rating": "8.6"
@@ -1144,14 +1162,14 @@
         },
         {
           "name": "Wintertime",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/27/5a6bb9922455e10cafaa7982ee5e7f14.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/27/5a6bb9922455e10cafaa7982ee5e7f14.jpg",
           "slug": "wintertime-mLKLhVBGbV3",
           "subject_id": "3292063833807804648",
           "rating": "6.8"
         },
         {
           "name": "Double Shuffle",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/1970ff05854f3a3bef3aa1fad9f34b81.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/09/1970ff05854f3a3bef3aa1fad9f34b81.jpg",
           "slug": "double-shuffle-29UCPWfCEj2",
           "subject_id": "1944671707596223120",
           "rating": "7.6"
@@ -1165,7 +1183,7 @@
         },
         {
           "name": "Gunshot",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/02/16/e33a900530af8f1de1c0c14b83c4d81e.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/02/16/e33a900530af8f1de1c0c14b83c4d81e.jpg",
           "slug": "gunshot-cKqaPSgxSb1",
           "subject_id": "1000114855891850040",
           "rating": "7.0"
@@ -1193,7 +1211,7 @@
         },
         {
           "name": "Decoding You",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/29/98b35238ff1ed55159826cd53dc51ef5.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/09/29/98b35238ff1ed55159826cd53dc51ef5.jpg",
           "slug": "decoding-you-sglyPhhTgm9",
           "subject_id": "7855198309265601040",
           "rating": "6.2"
@@ -1207,14 +1225,14 @@
         },
         {
           "name": "School Trip: Joined A Group I'm Not Close To",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/26/27e704403e3deb627d327f5aa73dabb5.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/27e704403e3deb627d327f5aa73dabb5.jpg",
           "slug": "school-trip-joined-a-group-im-not-close-to-UI6u7qBDX92",
           "subject_id": "1813454045390983672",
           "rating": "8.4"
         },
         {
           "name": "TAMED",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/27/2146871df8429f493f6c4e64471df504.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/10/27/2146871df8429f493f6c4e64471df504.jpg",
           "slug": "tamed-AaGXC6yEVha",
           "subject_id": "8635712317853001088",
           "rating": "6.1"
@@ -1262,14 +1280,14 @@
         },
         {
           "name": "Zatima",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/09/585297a9693c90b5bf993ba65e8258e1.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/10/09/585297a9693c90b5bf993ba65e8258e1.jpg",
           "slug": "zatima-YayVf8LklP",
           "subject_id": "695049665544344344",
           "rating": "6.7"
         },
         {
           "name": "Divorced Sistas",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/08/18/b09bb2fcdd577f078b6c5b02d2dc2601.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/08/18/b09bb2fcdd577f078b6c5b02d2dc2601.jpg",
           "slug": "divorced-sistas-eVJcGKrJyT9",
           "subject_id": "8305817665478836816",
           "rating": "6.4"
@@ -1283,7 +1301,7 @@
         },
         {
           "name": "The Family Business: New Orleans",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/26/48ea07f0676414dc636c90a813ff7feb.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/48ea07f0676414dc636c90a813ff7feb.jpg",
           "slug": "the-family-business-new-orleans-iFa9ZOFLnt1",
           "subject_id": "1237064589544770608",
           "rating": "7.0"
@@ -1297,14 +1315,14 @@
         },
         {
           "name": "Bruh",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/12/42f0e1137b74866326940a71aae6fa1d.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/12/42f0e1137b74866326940a71aae6fa1d.jpg",
           "slug": "bruh-4MltEwHC2f7",
           "subject_id": "6078724833162969936",
           "rating": "4.1"
         },
         {
           "name": "The Family Business",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/03/2d337fa060a8eec8c8cd140d164f3dcf.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/03/2d337fa060a8eec8c8cd140d164f3dcf.jpg",
           "slug": "the-family-business-O5KYeex1tT4",
           "subject_id": "4108074495649403936",
           "rating": "7.0"
@@ -1318,63 +1336,63 @@
         },
         {
           "name": "Lil Kev",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/26/3aeb97d0d11547c29f7fe0cddcddae32.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/26/3aeb97d0d11547c29f7fe0cddcddae32.jpg",
           "slug": "lil-kev-yh4Gs0bd2x5",
           "subject_id": "4643703771795803904",
           "rating": "5.4"
         },
         {
           "name": "Tyler Perry's Assisted Living",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2022/11/03/e81d5133c9f9194e4a0bd262facad45b.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2022/11/03/e81d5133c9f9194e4a0bd262facad45b.jpg",
           "slug": "tyler-perrys-assisted-living-UE8Ki7LVT96",
           "subject_id": "5169842088267109144",
           "rating": "3.8"
         },
         {
           "name": "The Ms. Pat Show",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/08/4aa3e49e86fdff70fa06de3dce4d8d5c.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/10/2e08313c4671ce6306fb929bd534fa2a.jpg",
           "slug": "the-ms-pat-show-qrzYGDJOzQa",
           "subject_id": "9104742735889712464",
           "rating": "8.1"
         },
         {
           "name": "Kingdom Business",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/26/37f2f2affce840247255d21b55ae2c28.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/37f2f2affce840247255d21b55ae2c28.jpg",
           "slug": "kingdom-business-Gh0zOMI2bx6",
           "subject_id": "5484931379559285840",
           "rating": "7.7"
         },
         {
           "name": "Average Joe",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/09/08/fc917606defde29c8f7e3feb3fd34994.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/08/fc917606defde29c8f7e3feb3fd34994.jpg",
           "slug": "average-joe-Cp7iesmcza9",
           "subject_id": "7696750596816532640",
           "rating": "7.3"
         },
         {
           "name": "Diarra from Detroit",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/01/71041259cc1006ede937624d6dd5d52b.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/01/71041259cc1006ede937624d6dd5d52b.jpg",
           "slug": "diarra-from-detroit-etToo06wv76",
           "subject_id": "5137437377136395312",
           "rating": "7.7"
         },
         {
           "name": "Sacrifice",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2022/11/03/5060eba00fd7aa0c963a03e7630b6e27.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2022/11/03/5060eba00fd7aa0c963a03e7630b6e27.jpg",
           "slug": "sacrifice-QIbq6G7Ypx6",
           "subject_id": "5488190286926861080",
           "rating": "6.3"
         },
         {
           "name": "The Porter",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/26/4fe033727fb285ae8041cd708b0f89ac.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/4fe033727fb285ae8041cd708b0f89ac.jpg",
           "slug": "the-porter-2JAXMde0re9",
           "subject_id": "7749109495150035584",
           "rating": "6.7"
         },
         {
           "name": "Diggstown",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2022/11/03/dd44e86dce416fa853297556d631dd78.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2022/11/03/dd44e86dce416fa853297556d631dd78.jpg",
           "slug": "diggstown-QKwRlTcNo59",
           "subject_id": "7626793179509314592",
           "rating": "6.6"
@@ -1394,14 +1412,14 @@
       "items": [
         {
           "name": "Neagley",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/14/cae6bf74aeb0d6411d531ca0bedd36b1.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/09/14/cae6bf74aeb0d6411d531ca0bedd36b1.jpg",
           "slug": "neagley-kgfRKfjK46",
           "subject_id": "82258967610676552",
           "rating": "6.9"
         },
         {
           "name": "Paris Has Fallen",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/29/df4a35a3cf60475e3ca87a43a12cc816.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/10/29/df4a35a3cf60475e3ca87a43a12cc816.jpg",
           "slug": "paris-has-fallen-MECZzYIddA8",
           "subject_id": "7204616799684888000",
           "rating": "6.5"
@@ -1422,7 +1440,7 @@
         },
         {
           "name": "The Day of the Jackal",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/ce822fdfb7f142b91bd0d55373e4f47e.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/26/ce822fdfb7f142b91bd0d55373e4f47e.jpg",
           "slug": "the-day-of-the-jackal-inLkJUZoke",
           "subject_id": "193974049297629648",
           "rating": "8.1"
@@ -1436,7 +1454,7 @@
         },
         {
           "name": "The Agency",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/24/f2e159556d3b92e801dfe690292a638e.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/24/f2e159556d3b92e801dfe690292a638e.jpg",
           "slug": "the-agency-sEVdHREsye5",
           "subject_id": "4393540530991416920",
           "rating": "7.5"
@@ -1450,14 +1468,14 @@
         },
         {
           "name": "M.I.A.",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/29/dabefc98b4c25ca9c68ac8e2f807e380.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/29/dabefc98b4c25ca9c68ac8e2f807e380.jpg",
           "slug": "m-i-a-8GHK5jqkPU2",
           "subject_id": "2447882850302054880",
           "rating": "6.4"
         },
         {
           "name": "Prisoner",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/05/06/8f27d54dd1cfba569df444c9d0f310df.jpeg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/05/06/8f27d54dd1cfba569df444c9d0f310df.jpeg",
           "slug": "prisoner-G1gDsMxCMa8",
           "subject_id": "6860381857637712240",
           "rating": "7.1"
@@ -1471,14 +1489,14 @@
         },
         {
           "name": "Paradise",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/03/e769098804e05808cfc589761b8c5b00.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/09/d40e4c0fe485c49305b74e0b65eec01e.jpg",
           "slug": "paradise-CDwD5QsArZ4",
           "subject_id": "4188983341900858800",
           "rating": "7.9"
         },
         {
           "name": "Hijack",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/05/8434947903c77699de31b3bcadf303f5.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/05/8434947903c77699de31b3bcadf303f5.jpg",
           "slug": "hijack-gWnlIrXmfp4",
           "subject_id": "3698980580839801328",
           "rating": "7.3"
@@ -1492,7 +1510,7 @@
         },
         {
           "name": "The Copenhagen Test",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/09/14/7ec806e502deb6c19672698ac576ca79.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/14/7ec806e502deb6c19672698ac576ca79.jpg",
           "slug": "the-copenhagen-test-o2p7ZhDoYY",
           "subject_id": "825412349548022832",
           "rating": "7.1"
@@ -1506,7 +1524,7 @@
         },
         {
           "name": "The Last Frontier",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/22/5feb79152065c887a3b09ed247704653.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/09/2befd833d3b8b6ff7f2f81c664058364.jpg",
           "slug": "the-last-frontier-6bGhstHlWw1",
           "subject_id": "1285226284775361584",
           "rating": "6.7"
@@ -1519,7 +1537,7 @@
       "items": [
         {
           "name": "Snowfall",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/27/bd0959b7ce517e11ee5a4294e987317c.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/27/bd0959b7ce517e11ee5a4294e987317c.jpg",
           "slug": "snowfall-6JvIRkxS4b",
           "subject_id": "149973373144159000",
           "rating": "8.5"
@@ -1540,14 +1558,14 @@
         },
         {
           "name": "Tulsa King",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/02/2f89b88496cf4bb7ea2bff7b85156d35.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/02/2f89b88496cf4bb7ea2bff7b85156d35.jpg",
           "slug": "tulsa-king-MsmATkU0Mg6",
           "subject_id": "5262873104975547168",
           "rating": "7.9"
         },
         {
           "name": "MobLand",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/175d81338183b88c3d92a3b09a27d3fa.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/09/175d81338183b88c3d92a3b09a27d3fa.jpg",
           "slug": "mobland-wWHa6Cu6fa5",
           "subject_id": "4335165664987072680",
           "rating": "8.4"
@@ -1561,21 +1579,21 @@
         },
         {
           "name": "The Family Business: New Orleans",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/26/48ea07f0676414dc636c90a813ff7feb.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/48ea07f0676414dc636c90a813ff7feb.jpg",
           "slug": "the-family-business-new-orleans-iFa9ZOFLnt1",
           "subject_id": "1237064589544770608",
           "rating": "7.0"
         },
         {
           "name": "Gangs of London",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/26/70c0a3584d216d586a8a60a5726e5b7e.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/70c0a3584d216d586a8a60a5726e5b7e.jpg",
           "slug": "gangs-of-london-ilQtJgRW5B6",
           "subject_id": "5537967377339536416",
           "rating": "8.0"
         },
         {
           "name": "Animal Kingdom",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/27/e6614dc6717764c9cb6c891543948379.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/27/e6614dc6717764c9cb6c891543948379.jpg",
           "slug": "animal-kingdom-wGT94IUFbD9",
           "subject_id": "8084190016664130592",
           "rating": "8.2"
@@ -1589,42 +1607,42 @@
         },
         {
           "name": "Power Book II: Ghost",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/26/5aabd308d910cd4a847c38965cd54a65.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/5aabd308d910cd4a847c38965cd54a65.jpg",
           "slug": "power-book-ii-ghost-mvUr6FdWgF",
           "subject_id": "558719019793142816",
           "rating": "7.5"
         },
         {
           "name": "Power Book IV: Force",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/08/23/c69acba425504db3b9bbca11d87389c5.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/08/23/c69acba425504db3b9bbca11d87389c5.jpg",
           "slug": "power-book-iv-force-yhwvt88NUu9",
           "subject_id": "7972206956398400280",
           "rating": "8.1"
         },
         {
           "name": "Power Book III: Raising Kanan",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/06/1167877830973c9bfb3235a80bd3f51d.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/09/879639c273e4cd7f5650cc5bb1157b70.jpg",
           "slug": "power-book-iii-raising-kanan-u5VE8tVK705",
           "subject_id": "4198190468661924632",
           "rating": "7.7"
         },
         {
           "name": "BMF",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/09/08/5491f2c2ef0e4ea7b4e5ebc2cfd0b8c1.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/08/5491f2c2ef0e4ea7b4e5ebc2cfd0b8c1.jpg",
           "slug": "bmf-qXPfEZglmk9",
           "subject_id": "7829314425252631320",
           "rating": "7.4"
         },
         {
           "name": "The Endgame",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2022/11/03/8621c8033d25479280d59dedc03dec3d.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2022/11/03/8621c8033d25479280d59dedc03dec3d.jpg",
           "slug": "the-endgame-mT22Mg5tZ91",
           "subject_id": "974554317418026016",
           "rating": "6.9"
         },
         {
           "name": "The Take",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/27/2dec9905dff2913dde4a3a18eeca4169.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/27/2dec9905dff2913dde4a3a18eeca4169.jpg",
           "slug": "the-take-kgjamTRlN33",
           "subject_id": "2569285037451530032",
           "rating": "7.7"
@@ -1638,14 +1656,14 @@
         },
         {
           "name": "Boardwalk Empire",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/27/cc8ab7daf213f3e3bf5c55ed40187d61.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/27/cc8ab7daf213f3e3bf5c55ed40187d61.jpg",
           "slug": "boardwalk-empire-Sz63XegH5H4",
           "subject_id": "3940536237420858144",
           "rating": "8.6"
         },
         {
           "name": "Tokyo Vice",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2025/11/03/c74d3e2df63686964019b6236b1440ca.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2025/11/03/c74d3e2df63686964019b6236b1440ca.jpg",
           "slug": "tokyo-vice-GLH65C8Z3z5",
           "subject_id": "4671165186559071000",
           "rating": "8.1"
@@ -1686,7 +1704,7 @@
         },
         {
           "name": "One Piece [netflix]",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/27/2cadcc74c9561b7699b869a747b2d922.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/09/853e001105907bfad9f238fb75c95786.jpg",
           "slug": "one-piece-netflix-qL3bmkP9Rr1",
           "subject_id": "1216407338207298384",
           "rating": "8.3"
@@ -1700,21 +1718,21 @@
         },
         {
           "name": "Wednesday",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/ba6a242da09b5e1f7051b3f068e91f6f.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/10/126ec87c2dcfb8159d4867f522c2f54e.jpg",
           "slug": "wednesday-urChTxajYKa",
           "subject_id": "9028867555875774472",
           "rating": "8.0"
         },
         {
           "name": "A Wrinkle in Time",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/27/a4e4fdee98a204eeefe9518c541e9859.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/27/a4e4fdee98a204eeefe9518c541e9859.jpg",
           "slug": "a-wrinkle-in-time-ybrgzgLrhIa",
           "subject_id": "8992435016898596648",
           "rating": "4.3"
         },
         {
           "name": "Dark [English]",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/27/e6f0b937478f8abff12b8e1a974af311.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/27/e6f0b937478f8abff12b8e1a974af311.jpg",
           "slug": "dark-english-UG1YreRp7K5",
           "subject_id": "4820822255225686840",
           "rating": "8.7"
@@ -1735,21 +1753,21 @@
         },
         {
           "name": "Sweet Tooth",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/08/bcd96c7b0d31fd02c4f821019cdd8f0a.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/09/08/bcd96c7b0d31fd02c4f821019cdd8f0a.jpg",
           "slug": "sweet-tooth-QI3N2XiPbi9",
           "subject_id": "7799944270651479072",
           "rating": "7.7"
         },
         {
           "name": "Dead Boy Detectives",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/a42e81cc7a7598f62e9858e05b4c78f9.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/26/a42e81cc7a7598f62e9858e05b4c78f9.jpg",
           "slug": "dead-boy-detectives-qDLnOBFkM53",
           "subject_id": "2596136651147592784",
           "rating": "7.5"
         },
         {
           "name": "Merlin",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/27/008f87902d7f9d7af48a51833b677dbd.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/27/008f87902d7f9d7af48a51833b677dbd.jpg",
           "slug": "merlin-sMxCiIO6fZ9",
           "subject_id": "8382755684005333552",
           "rating": "7.9"
@@ -1763,7 +1781,7 @@
         },
         {
           "name": "Teen Wolf",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/27/8c2361ea97cd52332b9540a731ee26d3.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/27/8c2361ea97cd52332b9540a731ee26d3.jpg",
           "slug": "teen-wolf-wKJrLSqXnC1",
           "subject_id": "1358939779294970704",
           "rating": "7.7"
@@ -1777,14 +1795,14 @@
         },
         {
           "name": "Legacies",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/1c3718b6e3be3173bc19ad3f32faf4bc.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/26/1c3718b6e3be3173bc19ad3f32faf4bc.jpg",
           "slug": "legacies-sIZc8eEYQT2",
           "subject_id": "2434705759104553752",
           "rating": "7.2"
         },
         {
           "name": "Locke & Key",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/27/de08c2c80ec36da5c8760af128b776f9.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/27/de08c2c80ec36da5c8760af128b776f9.jpg",
           "slug": "locke-and-key-M2XFH135x33",
           "subject_id": "2565732360763364384",
           "rating": "7.3"
@@ -1793,8 +1811,79 @@
     },
     {
       "section": "Popular Movie",
-      "count": 0,
-      "items": []
+      "count": 10,
+      "items": [
+        {
+          "name": "Maatrubhumi[CAM]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/26/0d7cda4547f6de48132182cee402d27d.jpg",
+          "slug": "maatrubhumi-cam-4S8BgyE9Gm7",
+          "subject_id": "6182115747465414480",
+          "rating": "6.8"
+        },
+        {
+          "name": "Jagun Jagun 2 (War of Warriors)",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/26/d546188e95b52777b124b7e9e3c89206.jpg",
+          "slug": "jagun-jagun-2-war-of-warriors-uZlUXjCLZz7",
+          "subject_id": "6362380029225487048",
+          "rating": "6.9"
+        },
+        {
+          "name": "Omega",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/02/d6570da1f6cc9cb1e3c0b90d83377ec3.jpg",
+          "slug": "omega-Is7mZLz6Sk3",
+          "subject_id": "2800453355892630288",
+          "rating": "5.5"
+        },
+        {
+          "name": "THE FOUR",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/07/f60e73665485df8fc397ab019f18e1c4.jpg",
+          "slug": "the-four-sKCKAfc4199",
+          "subject_id": "7675761194183323336",
+          "rating": "0"
+        },
+        {
+          "name": "Never Surrender [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/09/5fd327d52e92a8f968845d7937520ca4.jpeg",
+          "slug": "never-surrender-english-Q4rlYtE9oN",
+          "subject_id": "668591397301372048",
+          "rating": "6.5"
+        },
+        {
+          "name": "Drawn Together [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/17/3ddfc4947f0385300abfb5950a8edff7.jpg",
+          "slug": "drawn-together-english-SveJzNvP0h2",
+          "subject_id": "1908910611593841624",
+          "rating": "5.4"
+        },
+        {
+          "name": "Drive - The Pretenders [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/27/6aa66876c524133b736dc42677c15f0b.jpg",
+          "slug": "drive-the-pretenders-english-kKO55BW9kf7",
+          "subject_id": "6082553684301335688",
+          "rating": "6.3"
+        },
+        {
+          "name": "Desire [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/07/13/3349443a0215b5e819352749b5cb4419.jpg",
+          "slug": "desire-english-kmGdK7SpIa8",
+          "subject_id": "6859463871728871848",
+          "rating": "6.2"
+        },
+        {
+          "name": "High School of the Dead: Drifters of the Dead [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/03/30/d88218d9ac2cdfcaa6609de1d2b4a1a5.jpg",
+          "slug": "high-school-of-the-dead-drifters-of-the-dead-english-axikFMBkkla",
+          "subject_id": "8681711856752519040",
+          "rating": "5.6"
+        },
+        {
+          "name": "Dragon Ball Super: Broly [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2025/04/30/4ae4ad54cb7f303e3195d65bced3aa0a.jpg",
+          "slug": "dragon-ball-super-broly-english-6rWH943pOR4",
+          "subject_id": "4085668270278426992",
+          "rating": "7.1"
+        }
+      ]
     },
     {
       "section": "K-Drama",
@@ -1802,14 +1891,14 @@
       "items": [
         {
           "name": "100 Days of Deception",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/29/da61553146e3887c6ccca52465663ca8.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/29/da61553146e3887c6ccca52465663ca8.jpg",
           "slug": "100-days-of-deception-Mw4TijbCJX6",
           "subject_id": "5844444070034161864",
           "rating": "8.5"
         },
         {
           "name": "Gift",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/07/c6bcddbf7d7372c5e6e45a5531827c1e.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/07/c6bcddbf7d7372c5e6e45a5531827c1e.jpg",
           "slug": "gift-QOKQcfCuKD3",
           "subject_id": "3055995938545224392",
           "rating": "8.5"
@@ -1837,14 +1926,14 @@
         },
         {
           "name": "Nine to Six",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/17/58982595348a5766c5bc9d3ac56045bc.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/17/58982595348a5766c5bc9d3ac56045bc.jpg",
           "slug": "nine-to-six-ifl45YnYIi9",
           "subject_id": "7807181473618218872",
           "rating": "6.3"
         },
         {
           "name": "Sacred Jewel",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/26/fcd99451ac98defee42b19220ed2c9ca.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/26/fcd99451ac98defee42b19220ed2c9ca.jpg",
           "slug": "sacred-jewel-4C0kK2VReH",
           "subject_id": "585341368671824632",
           "rating": "6.5"
@@ -1858,7 +1947,7 @@
         },
         {
           "name": "Good Partner",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/07/7934059149a7c144d987a532636c0a2c.jpeg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/07/7934059149a7c144d987a532636c0a2c.jpeg",
           "slug": "good-partner-C11HsHwegS5",
           "subject_id": "4931044104559018096",
           "rating": "7.8"
@@ -1879,7 +1968,7 @@
         },
         {
           "name": "Final Table",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/08/5c76b3b07f6ac045bbceb50a4e449b7a.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/08/5c76b3b07f6ac045bbceb50a4e449b7a.jpg",
           "slug": "final-table-a1G9iGEikF1",
           "subject_id": "1398752416195038344",
           "rating": "6.7"
@@ -1893,7 +1982,7 @@
         },
         {
           "name": "Francesca Next Door",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/10/28/cf1b8258d9aad859c465dd9d86d3cee2.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/28/cf1b8258d9aad859c465dd9d86d3cee2.jpg",
           "slug": "francesca-next-door-ujaJNVB0ii8",
           "subject_id": "6961994761243086760",
           "rating": "7.1"
@@ -1921,7 +2010,7 @@
         },
         {
           "name": "One of a Kind Romance",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/28/de1049fb011063b4e6621e9fca92bb58.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/10/28/de1049fb011063b4e6621e9fca92bb58.jpg",
           "slug": "one-of-a-kind-romance-0EkHs9DbYp5",
           "subject_id": "4548065360972500104",
           "rating": "6.4"
@@ -1937,44 +2026,192 @@
     },
     {
       "section": "Nollywood",
-      "count": 0,
-      "items": []
+      "count": 20,
+      "items": [
+        {
+          "name": "LIKE MOTHER LIKE SCAR",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/27/0e517c0ead346599ec3a765d5566d949.jpg",
+          "slug": "like-mother-like-scar-M8UIYWaaXC1",
+          "subject_id": "1366626559037268640",
+          "rating": "0"
+        },
+        {
+          "name": "ASE 2",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/05/cde58b92ac5e8b697c969710cadf4436.jpg",
+          "slug": "ase-2-uvU07FsArJ6",
+          "subject_id": "5650988678840210896",
+          "rating": "0"
+        },
+        {
+          "name": "AGAINST ALL ODDS",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/21/de9f708fedb16e652e606b991443e88e.jpg",
+          "slug": "against-all-odds-iFq1TuPkhIa",
+          "subject_id": "8992410605915104976",
+          "rating": "0"
+        },
+        {
+          "name": "MY THERAPIST",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/05/e3182b099cdfa27781c71cf584a10220.jpg",
+          "slug": "my-therapist-Ugkher3Tff8",
+          "subject_id": "6920920210875081376",
+          "rating": "0"
+        },
+        {
+          "name": "NO WAY OUT",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/24/ccaff3178989308db4ac613ed66c2f18.jpg",
+          "slug": "no-way-out-y94zeXSimy4",
+          "subject_id": "3822328398911885896",
+          "rating": "0"
+        },
+        {
+          "name": "THE GUEST ROOM",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/19/3f4e177e6a5a78963026e1b777b37ab5.jpg",
+          "slug": "the-guest-room-IaUS63Ynxp6",
+          "subject_id": "5381512990351151688",
+          "rating": "0"
+        },
+        {
+          "name": "THE PRICE OF LUST",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/15/48e446bc34d49671dafd3611cb8e7030.jpg",
+          "slug": "the-price-of-lust-SXK83ioklX5",
+          "subject_id": "4999841889823118824",
+          "rating": "0"
+        },
+        {
+          "name": "OTHER HALF OF MY HEART",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/08/650af6922edd2544378b29bf67c765d9.jpg",
+          "slug": "other-half-of-my-heart-Ox0s6iJeML6",
+          "subject_id": "5682571463153315760",
+          "rating": "0"
+        },
+        {
+          "name": "MAMA ELO",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/16/722b493639b8ec6c4813961b0cac7579.jpg",
+          "slug": "mama-elo-wab5uNO3B23",
+          "subject_id": "2553064304794820176",
+          "rating": "0"
+        },
+        {
+          "name": "GLORIA MUST GO",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/18/ef1f08b3bd9429e8e5095779e073b4fe.jpg",
+          "slug": "gloria-must-go-cEX21Rp6O15",
+          "subject_id": "4220973519431258696",
+          "rating": "0"
+        },
+        {
+          "name": "OLOSHO DOLLAR",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/c3249ada6453f09ea80a0a1752cf1fce.jpg",
+          "slug": "olosho-dollar-I8BPomzL4ha",
+          "subject_id": "8624165014808811288",
+          "rating": "0"
+        },
+        {
+          "name": "ORI",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/ee222b3e749b7ec0178d4ac6631caf77.jpg",
+          "slug": "ori-YYjV5ADLHya",
+          "subject_id": "8862810989960518232",
+          "rating": "0"
+        },
+        {
+          "name": "LA FORCE CACHÉE D'UNE FEMME",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/17971f524c85013dffff0cfad5553bed.jpg",
+          "slug": "la-force-cachee-dune-femme-UQYaUM7D0Sa",
+          "subject_id": "9124134117557393200",
+          "rating": "0"
+        },
+        {
+          "name": "À huis clos, il m’a montré le monstre qu’il cachait du monde",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/bbe8da920e1ad1189a00a35f92240a4e.jpg",
+          "slug": "a-huis-clos-il-ma-montre-le-monstre-quil-cachait-du-monde-YyadOaKXEXa",
+          "subject_id": "9200625767112234776",
+          "rating": "0"
+        },
+        {
+          "name": "SAVE HER SOUL 2",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/dd1c618adcdc93b238e07426b7b06fd0.jpg",
+          "slug": "save-her-soul-2-4UZa4DOuNx1",
+          "subject_id": "1296830411309569816",
+          "rating": "0"
+        },
+        {
+          "name": "J'ai perdu la femme que j'aime au profit d'un autre homme parce que j'étais timide",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/1eeec83e48b7ea04b35b3329a983f4f9.jpg",
+          "slug": "jai-perdu-la-femme-que-jaime-au-profit-dun-autre-homme-parce-que-jetais-timide-qJivghitts1",
+          "subject_id": "1224772817271641904",
+          "rating": "0"
+        },
+        {
+          "name": "ALAPA",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/95c2a2d14e34956c2c7e5ff5e15310f2.jpg",
+          "slug": "alapa-UU0AlPH5Y7",
+          "subject_id": "107880109683760600",
+          "rating": "0"
+        },
+        {
+          "name": "APENA",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/d04bf60ffa524eba9537232c6f2522d7.jpg",
+          "slug": "apena-O3Rpf0t6Da",
+          "subject_id": "143908906702722856",
+          "rating": "0"
+        },
+        {
+          "name": "THE UNWANTED WIFE",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/b7fdb7cbf6a2bf7e04f4cd8568d9dd75.jpg",
+          "slug": "the-unwanted-wife-Kp3kLoupaf1",
+          "subject_id": "1044628832176820632",
+          "rating": "0"
+        },
+        {
+          "name": "HUSTLE FOR LOVE",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/68e7a9e244741893629d1ac631fbc47e.jpg",
+          "slug": "hustle-for-love-KJzzI3HfTN",
+          "subject_id": "675381216610342696",
+          "rating": "0"
+        }
+      ]
     },
     {
       "section": "C-Drama",
       "count": 20,
       "items": [
         {
+          "name": "Yunchu's Vengeance",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/10/bb84c2c0d59e47c4d8d99799b7a442f7.jpeg",
+          "slug": "yunchus-vengeance-swReHPWKZo",
+          "subject_id": "338374159598252560",
+          "rating": "6.8"
+        },
+        {
           "name": "That Untold Stories",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/30/a2348583fa62e7cc0c8596d80a84db6c.jpeg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/30/a2348583fa62e7cc0c8596d80a84db6c.jpeg",
           "slug": "that-untold-stories-o0sXYP379e3",
           "subject_id": "2709407239529448272",
           "rating": "0"
         },
         {
           "name": "The Melody of Love",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/02/bf0e10863c79bb1e5184b53192c6b9d3.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/02/bf0e10863c79bb1e5184b53192c6b9d3.jpg",
           "slug": "the-melody-of-love-MA4TtWXfdm6",
           "subject_id": "5336506749610779408",
           "rating": "7.0"
         },
         {
           "name": "River of No Return",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/08/4eece45fe35d48fbdfd121c2c9ee57d1-s.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/10/07fd8315a89daf0be3e4c02e6bd58470.jpg",
           "slug": "river-of-no-return-M48ENZVkZMa",
           "subject_id": "9056166285867991224",
-          "rating": "6.2"
+          "rating": "5.9"
         },
         {
           "name": "Sunshine Through the Rain",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/08/225706d52857c26cefe88e5a3187eddb-s.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/08/225706d52857c26cefe88e5a3187eddb-s.jpg",
           "slug": "sunshine-through-the-rain-g8O3ZLJSDF1",
           "subject_id": "1403027945542800608",
           "rating": "8.6"
         },
         {
           "name": "When I Meet the Moon",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/26/96db0dd052975a43d1f256e4a7518da4.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/96db0dd052975a43d1f256e4a7518da4.jpg",
           "slug": "when-i-meet-the-moon-uz2haTaQZw1",
           "subject_id": "1285988624290461784",
           "rating": "6.0"
@@ -2023,14 +2260,14 @@
         },
         {
           "name": "Irreplaceable",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/09/c64b415612b09b2270bf016eea2679dc-s.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/c64b415612b09b2270bf016eea2679dc-s.jpg",
           "slug": "irreplaceable-0ODsVgkdu95",
           "subject_id": "4324927743927415016",
           "rating": "7.1"
         },
         {
           "name": "The Early Spring",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/06/2f15354c5a7dc0cac36d5201cbaa8ee2.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/06/2f15354c5a7dc0cac36d5201cbaa8ee2.jpg",
           "slug": "the-early-spring-2LpemdrrJx5",
           "subject_id": "4653142619558688856",
           "rating": "8.1"
@@ -2044,28 +2281,28 @@
         },
         {
           "name": "Against the Current",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/04/5cd23d8ea000ab1adcdabace21aaf451.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/09/04/5cd23d8ea000ab1adcdabace21aaf451.jpg",
           "slug": "against-the-current-Cf0MeaVEAZ9",
           "subject_id": "8387460927515509288",
           "rating": "6.5"
         },
         {
           "name": "Blossom Through the Cloud",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/03/4442ae5d377af32b8242abe55e6ffd61.jpeg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/09/03/4442ae5d377af32b8242abe55e6ffd61.jpeg",
           "slug": "blossom-through-the-cloud-ccN3reMKyx",
           "subject_id": "454312153525502096",
           "rating": "6.4"
         },
         {
           "name": "Pull Strings",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/12/78124441aa06bdfd78834d9f4a734da7.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/12/78124441aa06bdfd78834d9f4a734da7.jpg",
           "slug": "pull-strings-oeN11uKAnc7",
           "subject_id": "6042691840497846024",
           "rating": "7.3"
         },
         {
           "name": "The Road to Splendor",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/27/0cbcd15e0096c00d1412da51b1bd4e5b.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/10/27/0cbcd15e0096c00d1412da51b1bd4e5b.jpg",
           "slug": "the-road-to-splendor-YsVTLrsaCQ7",
           "subject_id": "6587357817492373952",
           "rating": "7.2"
@@ -2076,20 +2313,154 @@
           "slug": "genius-girlfriend-wY8axasYIt4",
           "subject_id": "3759592834895073352",
           "rating": "7.3"
-        },
-        {
-          "name": "Royal Betrothal",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/20/774e72d4acc86a519043097ea0e4a0b0.jpg",
-          "slug": "royal-betrothal-4Yp1g5vvya1",
-          "subject_id": "982204730598381448",
-          "rating": "6.6"
         }
       ]
     },
     {
       "section": "Popular Series",
-      "count": 0,
-      "items": []
+      "count": 20,
+      "items": [
+        {
+          "name": "Student of the Year 3",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/02/6f45b0fdf1dfa8c6e7a17ad8a4eb50ba.jpg",
+          "slug": "student-of-the-year-3-Ol6BuNQgDga",
+          "subject_id": "8618161652330021112",
+          "rating": "4.4"
+        },
+        {
+          "name": "The Remarried Empress",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/03/6e3ae85e6bc59b34d165d6239054789e.jpg",
+          "slug": "the-remarried-empress-aVOAhKemMG",
+          "subject_id": "579116273137862480",
+          "rating": "7.2"
+        },
+        {
+          "name": "Campus Drivers",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/06/5f428e50afccee1894f4070badd6e5d0.jpg",
+          "slug": "campus-drivers-W5KxCPlIXm2",
+          "subject_id": "1989452893123925088",
+          "rating": "7.2"
+        },
+        {
+          "name": "The Body",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/08/921b86144a4262d1f59242c732f76168.jpg",
+          "slug": "the-body-swzRnJ8bb14",
+          "subject_id": "3373175524922212368",
+          "rating": "7.3"
+        },
+        {
+          "name": "Love Is Blind: South Africa",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/04/a575796dd4c58c21e46dd5df7d3a7f32.jpg",
+          "slug": "love-is-blind-south-africa-SFd593YLWH5",
+          "subject_id": "4791424203738214368",
+          "rating": "6.0"
+        },
+        {
+          "name": "Jo Bachay Hain Sang Samait Lo [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/26/d9e4703205a73303cb9ca58fecc8845b.jpg",
+          "slug": "jo-bachay-hain-sang-samait-lo-english-oiDOB47JBl8",
+          "subject_id": "7006911202807149200",
+          "rating": "6.4"
+        },
+        {
+          "name": "Trinity",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/08/aa8db166fdbe81e813dc51cb238f68da.jpg",
+          "slug": "trinity-QuqbPL3nE24",
+          "subject_id": "3393086452140493080",
+          "rating": "5.0"
+        },
+        {
+          "name": "Collect & Praise",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/26/e33e71439146ea0d3c218e5e7d19e079.jpg",
+          "slug": "collect-and-praise-4GoC7cCyGr1",
+          "subject_id": "1214092891463764688",
+          "rating": "6.8"
+        },
+        {
+          "name": "The Rules",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/216d54b506355d4ad4be55119c1c8a32.jpg",
+          "slug": "the-rules-Ea56t7Y8e95",
+          "subject_id": "4321418957510139752",
+          "rating": "6.8"
+        },
+        {
+          "name": "Akka",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/07/4795dcf9d456b4c5de03ccaad3c8ac6e.jpg",
+          "slug": "akka-8WdGvASvYC3",
+          "subject_id": "3045520063412555112",
+          "rating": "5.2"
+        },
+        {
+          "name": "The Dragon's Silly Captive",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/30/2e30667fa1502415f5bffa9fc756f84b.jpeg",
+          "slug": "the-dragons-silly-captive-W96b5BdkmV9",
+          "subject_id": "8330182912943580696",
+          "rating": "6.9"
+        },
+        {
+          "name": "12 12 12",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/06/d08e52c9def351d61b1fbd46d9219a21.jpg",
+          "slug": "12-12-12-gQ2HnAj3ny5",
+          "subject_id": "4661791271722305928",
+          "rating": "5.6"
+        },
+        {
+          "name": "Blade Runner 2099",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/06/550728c3a132dc759784297ca62e6aca.jpg",
+          "slug": "blade-runner-2099-WbNP50mH9K1",
+          "subject_id": "1464123087066202976",
+          "rating": "6.3"
+        },
+        {
+          "name": "Stars and Vows: Anele & Buzza",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/05/988e91e6652ca40232356e070f19e44e.jpg",
+          "slug": "stars-and-vows-anele-and-buzza-u1HWGmW7Dn4",
+          "subject_id": "3677093684660657688",
+          "rating": "6.0"
+        },
+        {
+          "name": "How to Ruin Diwali",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/02/b646fa90516a8f303576ef219f96843f.jpg",
+          "slug": "how-to-ruin-diwali-Aod9yTBiGm6",
+          "subject_id": "5342847925225931104",
+          "rating": "6.2"
+        },
+        {
+          "name": "Sleeping with the Enemy",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/02/674d26454a18d01dab3b025df54ab768.jpeg",
+          "slug": "sleeping-with-the-enemy-4YnIn9NqY66",
+          "subject_id": "5130213474609651224",
+          "rating": "6.4"
+        },
+        {
+          "name": "Sunshine Through the Rain",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/08/225706d52857c26cefe88e5a3187eddb-s.jpg",
+          "slug": "sunshine-through-the-rain-g8O3ZLJSDF1",
+          "subject_id": "1403027945542800608",
+          "rating": "8.6"
+        },
+        {
+          "name": "Final Table",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/08/5c76b3b07f6ac045bbceb50a4e449b7a.jpg",
+          "slug": "final-table-a1G9iGEikF1",
+          "subject_id": "1398752416195038344",
+          "rating": "6.7"
+        },
+        {
+          "name": "Please Put Them On, Takamine-san [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/73daadc869bd301665af67d385aebbaf.jpg",
+          "slug": "please-put-them-on-takamine-san-english-ytydhNDjQ44",
+          "subject_id": "3422768666180472696",
+          "rating": "5.9"
+        },
+        {
+          "name": "Nocturne",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/07/da6983bc4e8836d114d630e2c390367f.jpg",
+          "slug": "nocturne-aLNKnTYKz28",
+          "subject_id": "6749276456759056720",
+          "rating": "7.4"
+        }
+      ]
     },
     {
       "section": "Anime[English Dubbed]",
@@ -2097,28 +2468,28 @@
       "items": [
         {
           "name": "Dragon Ball Super: Beerus [English]",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/24/6ed72a217e28faa1d99f2c2fac5cf476.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/09/24/6ed72a217e28faa1d99f2c2fac5cf476.jpg",
           "slug": "dragon-ball-super-beerus-english-UuTHLTpZlo2",
           "subject_id": "2008290240653411792",
           "rating": "6.6"
         },
         {
           "name": "Bleach: Thousand-Year Blood War [English]",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/08/18/dfb652a2ab5dbad1ab05172bb471f0e2.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/08/18/dfb652a2ab5dbad1ab05172bb471f0e2.jpg",
           "slug": "bleach-thousand-year-blood-war-english-IKoyJ28zSi8",
           "subject_id": "6969976563899551152",
           "rating": "9.0"
         },
         {
           "name": "Steel Ball Run: JoJo's Bizarre Adventure [English]",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/24/976e52f41b3d9c9d657744790182acef.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/24/976e52f41b3d9c9d657744790182acef.jpg",
           "slug": "steel-ball-run-jojos-bizarre-adventure-english-wIUYrVfcdH1",
           "subject_id": "1424275672742135064",
           "rating": "9.3"
         },
         {
           "name": "That Time I Got Reincarnated as a Slime [English]",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/29/c1b00d15d6b189d182f27915e12d0efa.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/29/c1b00d15d6b189d182f27915e12d0efa.jpg",
           "slug": "that-time-i-got-reincarnated-as-a-slime-english-8Ug7ilvuM35",
           "subject_id": "4247695842800552928",
           "rating": "8.0"
@@ -2152,7 +2523,7 @@
       "items": [
         {
           "name": "Street Fighter",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/05/9110ba68b1df3166e39ce34b03792cb8.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/05/9110ba68b1df3166e39ce34b03792cb8.jpg",
           "slug": "street-fighter-2DhSc6ZNzf1",
           "subject_id": "1050173597374890184",
           "rating": "5.9"
@@ -2166,14 +2537,14 @@
         },
         {
           "name": "Way of the Warrior Kid",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/18/49d1063958eaba34e3ab6664324460ed.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/18/49d1063958eaba34e3ab6664324460ed.jpg",
           "slug": "way-of-the-warrior-kid-8gSDs3DajE6",
           "subject_id": "5581465553593585576",
           "rating": "6.5"
         },
         {
           "name": "The Last Temptation of Becky",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/07/ccf15a0786e35683255956343bb9973a.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/07/ccf15a0786e35683255956343bb9973a.jpg",
           "slug": "the-last-temptation-of-becky-wi7qU2t4Os4",
           "subject_id": "3747168628379206984",
           "rating": "6.5"
@@ -2201,7 +2572,7 @@
         },
         {
           "name": "By Any Means",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/03/3f26f655ac6db72c57a2c3631f2c89fd.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/03/3f26f655ac6db72c57a2c3631f2c89fd.jpg",
           "slug": "by-any-means-g02jddvJ7U4",
           "subject_id": "4116962936374151664",
           "rating": "6.5"
@@ -2236,7 +2607,7 @@
         },
         {
           "name": "Runner",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/24/ded94aef0b9a9709b1a488fb3e96923e.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/09/24/ded94aef0b9a9709b1a488fb3e96923e.jpg",
           "slug": "runner-QOMZhgKwwg",
           "subject_id": "223695587521217720",
           "rating": "6.6"
@@ -2257,7 +2628,7 @@
         },
         {
           "name": "One Last Shot",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/02/57e1e0a56e8c16fa9efb5b84ee1d6880.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/02/57e1e0a56e8c16fa9efb5b84ee1d6880.jpg",
           "slug": "one-last-shot-aHRYms5S2k6",
           "subject_id": "5307165083527700104",
           "rating": "5.1"
@@ -2297,36 +2668,57 @@
       "count": 17,
       "items": [
         {
+          "name": "The Murder of JonBenét Ramsey",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/713189ffbf4df304a5c877b86f2d7a4f.jpg",
+          "slug": "the-murder-of-jonbenet-ramsey-A6CXfu7pgD1",
+          "subject_id": "1370827648548619208",
+          "rating": "6.8"
+        },
+        {
+          "name": "Grifters",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/25/68a0ed55ff9c1cf860c1a2de062f5de8.jpg",
+          "slug": "grifters-WpmrdCdHLb7",
+          "subject_id": "6034417700892561304",
+          "rating": "6.0"
+        },
+        {
+          "name": "The Riot",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/26/35f9a142760cbdea16187127aabb66c4.jpg",
+          "slug": "the-riot-Kp98shW2jt7",
+          "subject_id": "6271829886558952256",
+          "rating": "6.4"
+        },
+        {
           "name": "Pride and Prejudice",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/25/b1b2ff8566c51b9888468b11293832b0.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/25/b1b2ff8566c51b9888468b11293832b0.jpg",
           "slug": "pride-and-prejudice-iPNGNtqguY6",
           "subject_id": "5854629441095319760",
           "rating": "6.8"
         },
         {
           "name": "The Good Daughter",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/25/ac08a19e543cde9338c898264cfeb289.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/25/ac08a19e543cde9338c898264cfeb289.jpg",
           "slug": "the-good-daughter-A8bB0NiMqn5",
           "subject_id": "4513696767455678328",
           "rating": "7.7"
         },
         {
           "name": "The Greatest",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/27/d120cf52f1326d4f4dd764abbe4dbfc2.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/27/d120cf52f1326d4f4dd764abbe4dbfc2.jpg",
           "slug": "the-greatest-KDSxRi8Obl1",
           "subject_id": "1126156476915115392",
           "rating": "7.7"
         },
         {
           "name": "Phony",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/11/84ddbc2c0c0ed273c69edcc9e055f881.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/11/84ddbc2c0c0ed273c69edcc9e055f881.jpg",
           "slug": "phony-SvoTSVY7mpa",
           "subject_id": "8736252417009933088",
           "rating": "6.7"
         },
         {
           "name": "It Gets Worse",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/25/a5709dcc69540093971164b63f79493c.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/25/a5709dcc69540093971164b63f79493c.jpg",
           "slug": "it-gets-worse-G1AVfzx6Zm5",
           "subject_id": "4507654516195606784",
           "rating": "6.5"
@@ -2340,7 +2732,7 @@
         },
         {
           "name": "Friends Sex and Games [English]",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/16/aa8cc9b49ee4f605e2dc1c934b083601.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/10/16/aa8cc9b49ee4f605e2dc1c934b083601.jpg",
           "slug": "friends-sex-and-games-english-2xCtXDIAWj3",
           "subject_id": "2787895782052185216",
           "rating": "6.2"
@@ -2354,14 +2746,14 @@
         },
         {
           "name": "The Final Problem [English]",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/04/f9e91c7dfacb3ea065c7365c71bd7460.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/04/f9e91c7dfacb3ea065c7365c71bd7460.jpg",
           "slug": "the-final-problem-english-4qg4h7nSkS1",
           "subject_id": "1574860321737567584",
           "rating": "6.3"
         },
         {
           "name": "Prefiero la Muerte [English]",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/08/b3d42bb3a1f956e7dcec196fcbff9879.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/08/b3d42bb3a1f956e7dcec196fcbff9879.jpg",
           "slug": "prefiero-la-muerte-english-G947sp5qMP4",
           "subject_id": "4058161071700558864",
           "rating": "5.9"
@@ -2389,31 +2781,10 @@
         },
         {
           "name": "Route 187",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/09/ae7a3a409cccc45e41f0a06884e7e7a6.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/09/09/ae7a3a409cccc45e41f0a06884e7e7a6.jpg",
           "slug": "route-187-k0Tca9HEg75",
           "subject_id": "4294893192245312976",
           "rating": "6.0"
-        },
-        {
-          "name": "A Tale of Two Cities",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/27/1e86116707281b206221cc3b272800e2.jpg",
-          "slug": "a-tale-of-two-cities-ubI4oE1NWL7",
-          "subject_id": "6524175007793700760",
-          "rating": "6.1"
-        },
-        {
-          "name": "Sterling Point",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/17/acf582c2c62e576607910237c80c06e2.jpg",
-          "slug": "sterling-point-MaXarsHFNM3",
-          "subject_id": "3178523771661606824",
-          "rating": "7.4"
-        },
-        {
-          "name": "Ludwig",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/24/27864be37d5e9fc7ca36e2033691e774.jpg",
-          "slug": "ludwig-swHaP3BupK3",
-          "subject_id": "3146170334924211528",
-          "rating": "8.1"
         }
       ]
     },
@@ -2423,21 +2794,21 @@
       "items": [
         {
           "name": "Only Murders in the Building",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/07/9d3981563b2a0fcb6092410ce67c8c3a.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/07/9d3981563b2a0fcb6092410ce67c8c3a.jpg",
           "slug": "only-murders-in-the-building-2PTHHiWJK48",
           "subject_id": "6778748702195860560",
           "rating": "8.0"
         },
         {
           "name": "C.B. Strike",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/26/147015f040a68ec0558f10ab6f850193.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/26/147015f040a68ec0558f10ab6f850193.jpg",
           "slug": "c-b-strike-ooUPDm96Fi3",
           "subject_id": "2770539261400073760",
           "rating": "7.9"
         },
         {
           "name": "P-Valley",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/26/fcc323bc6ce797cab3ac54b2cb608d19.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/26/fcc323bc6ce797cab3ac54b2cb608d19.jpg",
           "slug": "p-valley-CHaGLAbLIa7",
           "subject_id": "6020239565561156376",
           "rating": "7.5"
@@ -2451,28 +2822,28 @@
         },
         {
           "name": "The Chosen",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/02/51280176590e03adf16502b14a93d886.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/09/5dc886f128a1628ff89b1a32c93aaf66.jpg",
           "slug": "the-chosen-sSePWhZb342",
           "subject_id": "1733444317257025808",
           "rating": "9.1"
         },
         {
           "name": "Homestead",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/07567ae39ec901428996885524f6b59e.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/26/07567ae39ec901428996885524f6b59e.jpg",
           "slug": "homestead-S3GG89yKSV9",
           "subject_id": "8337262525507141928",
           "rating": "5.8"
         },
         {
           "name": "Black Doves",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/03/c569509c55fe38ec8a590f5d346dd8f1.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/03/c569509c55fe38ec8a590f5d346dd8f1.jpg",
           "slug": "black-doves-q1qSjQa2eY4",
           "subject_id": "4172487076891558208",
           "rating": "7.2"
         },
         {
           "name": "All's Fair",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/29/db29cbff7549e36171ed42aa070304a5.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/29/db29cbff7549e36171ed42aa070304a5.jpg",
           "slug": "alls-fair-EEiYGeuF4V6",
           "subject_id": "5808429592436162592",
           "rating": "3.7"
@@ -2486,14 +2857,14 @@
         },
         {
           "name": "Stick",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/27/064e242bb5ead09cbae7e23d6ffea381.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/27/064e242bb5ead09cbae7e23d6ffea381.jpg",
           "slug": "stick-UEKl6BAFJQ3",
           "subject_id": "3231798367760138296",
           "rating": "7.3"
         },
         {
           "name": "The Fall and Rise of Reggie Dinkins",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/ac36b36444b76546d86c83fc629ca378-s.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/09/ac36b36444b76546d86c83fc629ca378-s.jpg",
           "slug": "the-fall-and-rise-of-reggie-dinkins-MGZ1NmThw05",
           "subject_id": "4203546725061118680",
           "rating": "6.9"
@@ -2507,21 +2878,21 @@
         },
         {
           "name": "The Diplomat",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/12/e7034c8f7656cf86b4725ed2f497cce7.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/10/12/e7034c8f7656cf86b4725ed2f497cce7.jpg",
           "slug": "the-diplomat-IEpxGUU5No",
           "subject_id": "335609583102217048",
           "rating": "8.0"
         },
         {
           "name": "The Lowdown",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/12/1c1fa2c651c9ba7521feba9e8e54c94f.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/10/12/1c1fa2c651c9ba7521feba9e8e54c94f.jpg",
           "slug": "the-lowdown-aDnHinjYyI9",
           "subject_id": "8156962061868761472",
           "rating": "7.3"
         },
         {
           "name": "Slow Horses",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/6c84ba06ef4b7f28f9c7cfe763f1fd9d.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/e876657a4080040b4f94e736e5f4ee64.jpg",
           "slug": "slow-horses-Gf12w9CCwYa",
           "subject_id": "9212341723320439840",
           "rating": "8.4"
@@ -2534,42 +2905,42 @@
       "items": [
         {
           "name": "Breeder",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/17/239554840202b55e4b054b13aaffdd97.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/17/239554840202b55e4b054b13aaffdd97.jpg",
           "slug": "breeder-6TS0gDm94r9",
           "subject_id": "7920101970088969040",
           "rating": "6.7"
         },
         {
           "name": "Other Mommy",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/06/fc6f49bab812d87f7eedd1dc491b3d3f.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/06/fc6f49bab812d87f7eedd1dc491b3d3f.jpg",
           "slug": "other-mommy-84S8sHyyOJ1",
           "subject_id": "1459506971643629432",
           "rating": "5.3"
         },
         {
           "name": "The Night Driver",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/01/c7bebee47e07c7a061271b58f4da5391.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/01/c7bebee47e07c7a061271b58f4da5391.jpg",
           "slug": "the-night-driver-0qTmZbMtrK9",
           "subject_id": "8182400321013139560",
           "rating": "7.2"
         },
         {
           "name": "Appofeniacs",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/ad57f112a51623b0d9ec006bc71eea68.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/26/ad57f112a51623b0d9ec006bc71eea68.jpg",
           "slug": "appofeniacs-OP5vuZ10AZ9",
           "subject_id": "8387316929073233960",
           "rating": "7.7"
         },
         {
           "name": "Beware Boiúna",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/08/d0625ea8392f3e8dba7261993496ce39.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/08/d0625ea8392f3e8dba7261993496ce39.jpg",
           "slug": "beware-boiuna-CrAhOHtbBa4",
           "subject_id": "3500687337946858040",
           "rating": "5.6"
         },
         {
           "name": "Hope",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/28/bed3b73afeece623905068e38b3f137f.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/10/28/bed3b73afeece623905068e38b3f137f.jpg",
           "slug": "hope-qzPZdmrovaa",
           "subject_id": "8535219140137830216",
           "rating": "6.6"
@@ -2590,14 +2961,14 @@
         },
         {
           "name": "Crawlers",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/87c32644752e85eb7d71d1106ee4fe4e.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/09/87c32644752e85eb7d71d1106ee4fe4e.jpg",
           "slug": "crawlers-Wb74uJvcXv5",
           "subject_id": "4629072640358206176",
           "rating": "5.3"
         },
         {
           "name": "Don't Move",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/17/741f15febd6e3d9c27e4ee1202336a59.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/10/17/741f15febd6e3d9c27e4ee1202336a59.jpg",
           "slug": "dont-move-sI7Xtcj4A1a",
           "subject_id": "8414406166129821720",
           "rating": "4.6"
@@ -2611,28 +2982,28 @@
         },
         {
           "name": "Ice Cream Man",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/08/04/de3f5362aee4f59e3d760c6283c35a6c.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/08/04/de3f5362aee4f59e3d760c6283c35a6c.jpg",
           "slug": "ice-cream-man-werpFRACTy9",
           "subject_id": "8026099856525641752",
           "rating": "6.5"
         },
         {
           "name": "Teenage Sex and Death at Camp Miasma",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/1a85812e694f7f2c3a9989984af7465c.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/09/1a85812e694f7f2c3a9989984af7465c.jpg",
           "slug": "teenage-sex-and-death-at-camp-miasma-QScu6hklis5",
           "subject_id": "4579540480119166280",
           "rating": "6.4"
         },
         {
           "name": "Kiss of Death",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/15/51b68148e606b921d86650179b9fad51.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/09/15/51b68148e606b921d86650179b9fad51.jpg",
           "slug": "kiss-of-death-ORMAikj7NA6",
           "subject_id": "5533855725153307016",
           "rating": "6.3"
         },
         {
           "name": "Parasomnia",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/04/8382035c6a7cffd8701694040a47f71f.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/09/04/8382035c6a7cffd8701694040a47f71f.jpg",
           "slug": "parasomnia-gWBQYsXXbJ3",
           "subject_id": "3129679886374818448",
           "rating": "7.1"
@@ -2648,28 +3019,614 @@
     },
     {
       "section": "K-Drama",
-      "count": 0,
-      "items": []
+      "count": 20,
+      "items": [
+        {
+          "name": "Love in Disguise",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/47fee0304162576c9f1c3e4eef78779e.jpg",
+          "slug": "love-in-disguise-g88MCLZ8Na2",
+          "subject_id": "1824699943735411040",
+          "rating": "7.8"
+        },
+        {
+          "name": "100 Days of Deception",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/29/da61553146e3887c6ccca52465663ca8.jpg",
+          "slug": "100-days-of-deception-Mw4TijbCJX6",
+          "subject_id": "5844444070034161864",
+          "rating": "8.5"
+        },
+        {
+          "name": "Perfect Crown",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/27/fe6f7a3c8cd1dff98371262d287a6c5e.jpg",
+          "slug": "perfect-crown-yHFVCHx2YL7",
+          "subject_id": "6524447992693806504",
+          "rating": "7.8"
+        },
+        {
+          "name": "A Love Other Than Yours",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/07/49d40d66be5d2607423c9589653d9126.jpg",
+          "slug": "a-love-other-than-yours-W77cR5lvfL4",
+          "subject_id": "3996826000955958296",
+          "rating": "6.3"
+        },
+        {
+          "name": "In Your Radiant Season",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/25/0293f7117344626b0d7a66104647a0b4-s.jpg",
+          "slug": "in-your-radiant-season-88uBl12NBua",
+          "subject_id": "8807357512929495160",
+          "rating": "8.0"
+        },
+        {
+          "name": "See You at Work Tomorrow!",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/07/ac720939bb80767012fed6bda9bcb772.jpg",
+          "slug": "see-you-at-work-tomorrow-ok03JdyDSH4",
+          "subject_id": "3951221837417308168",
+          "rating": "7.1"
+        },
+        {
+          "name": "The Prosecutor's Proposal",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/06/26/bb82fe6996de44d0ffeaf97ca2d5c4f9.jpg",
+          "slug": "the-prosecutors-proposal-6zqTyuXZrba",
+          "subject_id": "8548014991247562192",
+          "rating": "6.5"
+        },
+        {
+          "name": "Take Charge of My Heart",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/24/bf67104d5b163f41ee03f64c49b5f63e.jpg",
+          "slug": "take-charge-of-my-heart-Gr79xsLpA5a",
+          "subject_id": "8468630071333515864",
+          "rating": "6.5"
+        },
+        {
+          "name": "Teach You A Lesson",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/20/cadbf15cd128c8732b6c28bb73db0d9a.jpg",
+          "slug": "teach-you-a-lesson-2Z8swXJ4HT",
+          "subject_id": "753945081585059560",
+          "rating": "8.4"
+        },
+        {
+          "name": "Too Young To Love",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/02/25/d2f6458323ce812bdc88da02f0cbb9fd.jpg",
+          "slug": "too-young-to-love-gEsZQ7wpgR1",
+          "subject_id": "1560348259678308136",
+          "rating": "6.9"
+        },
+        {
+          "name": "Mousetrap [Hindi] [Full episode]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/28/29453de66784104b0551c280e269e7d7.jpeg",
+          "slug": "mousetrap-hindi-full-episode-ib3GtjuJIOa",
+          "subject_id": "9079615145151721704",
+          "rating": "6.4"
+        },
+        {
+          "name": "Francesca Next Door",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/28/cf1b8258d9aad859c465dd9d86d3cee2.jpg",
+          "slug": "francesca-next-door-ujaJNVB0ii8",
+          "subject_id": "6961994761243086760",
+          "rating": "7.1"
+        },
+        {
+          "name": "Long-Term Relationship",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/28/233083f51c9ac40016c144c291be3f57.jpg",
+          "slug": "long-term-relationship-cSQBCHzkjd5",
+          "subject_id": "4376699876713843848",
+          "rating": "6.3"
+        },
+        {
+          "name": "Make Me Tingle",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/28/2b00ce695a70ba9aa611de20d20761b3.jpg",
+          "slug": "make-me-tingle-86hdO8iIka7",
+          "subject_id": "6014989210170672120",
+          "rating": "8.0"
+        },
+        {
+          "name": "My Bias, My Boss",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/9ac8a90e5a9f07997eca52b7fdff239c.jpg",
+          "slug": "my-bias-my-boss-WLJPOXtbR62",
+          "subject_id": "1771433716380746040",
+          "rating": "7.2"
+        },
+        {
+          "name": "Four Hands, Two Sonatas",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/05/0bb7315f0f9bfc419e7271024cb0c534.jpg",
+          "slug": "four-hands-two-sonatas-cwxtxxOsgp4",
+          "subject_id": "3699219544767103960",
+          "rating": "8.5"
+        },
+        {
+          "name": "Dive Into You",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/14/75b85589142095196a3ec9743ab3712e.jpg",
+          "slug": "dive-into-you-G56UVRdOSB4",
+          "subject_id": "3870036899930730728",
+          "rating": "6.2"
+        },
+        {
+          "name": "One of a Kind Romance",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/28/de1049fb011063b4e6621e9fca92bb58.jpg",
+          "slug": "one-of-a-kind-romance-0EkHs9DbYp5",
+          "subject_id": "4548065360972500104",
+          "rating": "6.4"
+        },
+        {
+          "name": "The Perfect Lie",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/04/874e7410efd16e58ef7f26194f4617fe.jpg",
+          "slug": "the-perfect-lie-CRR9vMyKVo2",
+          "subject_id": "2016098164780034552",
+          "rating": "7.4"
+        },
+        {
+          "name": "Boy, with Caution",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/30/bf034d9f2d6c6f5ff3c8d8fb4866a472.jpg",
+          "slug": "boy-with-caution-QAh832uSXH",
+          "subject_id": "595168660793213280",
+          "rating": "6.5"
+        }
+      ]
     },
     {
       "section": "Anime",
-      "count": 0,
-      "items": []
+      "count": 20,
+      "items": [
+        {
+          "name": "Makina-san's a Love Bot?! [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/9767573e7b819abd814d2d259fbbeda4.jpg",
+          "slug": "makina-sans-a-love-bot-english-QGWlO7qUkq3",
+          "subject_id": "2874427844300620896",
+          "rating": "4.8"
+        },
+        {
+          "name": "Chuhai Lips: Canned Flavor of Married Women [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/24e381ad7ea235641c4ad311482eab88.jpg",
+          "slug": "chuhai-lips-canned-flavor-of-married-women-english-yJm0eJDamna",
+          "subject_id": "8709187604358515040",
+          "rating": "5.6"
+        },
+        {
+          "name": "Spice and Wolf: Merchant Meets the Wise Wolf [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/07/adee514a9b83bde6f31a28a9b4edef1f.jpg",
+          "slug": "spice-and-wolf-merchant-meets-the-wise-wolf-english-OT5EIpErA2",
+          "subject_id": "35031796060409720",
+          "rating": "7.4"
+        },
+        {
+          "name": "Kaiju No. 8 [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/31/3e62a5d43eb01ac8f50938860bf6450b.jpg",
+          "slug": "kaiju-no-8-english-mR9Ucjhh7p7",
+          "subject_id": "6215111956123599216",
+          "rating": "8.2"
+        },
+        {
+          "name": "Overgeared [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/3c9000bc38d456d1cc95306dd3184bda.jpg",
+          "slug": "overgeared-english-4KETaBnOvT6",
+          "subject_id": "5787281919721340112",
+          "rating": "8.0"
+        },
+        {
+          "name": "Super Cub [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/451c978dfb2b4f4e78fc07f02ba87aa2.jpg",
+          "slug": "super-cub-english-IcPg7OJPGZ9",
+          "subject_id": "8388809060841308240",
+          "rating": "7.3"
+        },
+        {
+          "name": "Blue Lock [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/a85b71060ada606268cb93f493efd993.jpg",
+          "slug": "blue-lock-english-A4fHqXSweq1",
+          "subject_id": "1194436190875829184",
+          "rating": "8.1"
+        },
+        {
+          "name": "The Fragrant Flower Blooms with Dignity [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/08/18/537d652fa8d932e9ef76d0ccd73c7951.jpg",
+          "slug": "the-fragrant-flower-blooms-with-dignity-english-Ov9FsE7hjUa",
+          "subject_id": "9155279269399087504",
+          "rating": "8.3"
+        },
+        {
+          "name": "Dragon Ball Super: Beerus [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/24/6ed72a217e28faa1d99f2c2fac5cf476.jpg",
+          "slug": "dragon-ball-super-beerus-english-UuTHLTpZlo2",
+          "subject_id": "2008290240653411792",
+          "rating": "6.6"
+        },
+        {
+          "name": "Yowayowa Teacher [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/12/201e29f7a819d57b274c9f47aa706b00.jpg",
+          "slug": "yowayowa-teacher-english-C1hxmX0B578",
+          "subject_id": "6810376587423767584",
+          "rating": "6.1"
+        },
+        {
+          "name": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/05/bbc5272fa26ae7678ad059a12d28e437.jpg",
+          "slug": "the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-english-Ewy6hwDmGI1",
+          "subject_id": "1444181178638037520",
+          "rating": "7.3"
+        },
+        {
+          "name": "Sakamoto Days [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/02/4583003a2342864d2027792133904e99.jpg",
+          "slug": "sakamoto-days-english-ijPlmoxSvf5",
+          "subject_id": "4406513734722765168",
+          "rating": "7.5"
+        },
+        {
+          "name": "Sentenced to Be a Hero: The Prison Records of Penal Hero Unit 9004 [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/02/2d1feed5c354a48fc24a5bb24ec88a64.jpg",
+          "slug": "sentenced-to-be-a-hero-the-prison-records-of-penal-hero-unit-9004-english-EKVPeSWn2V9",
+          "subject_id": "8325829247403279288",
+          "rating": "7.9"
+        },
+        {
+          "name": "I Parry Everything [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/192a2fac86116806403a56e26c2bbfdd.jpg",
+          "slug": "i-parry-everything-english-YI3oRhAUry5",
+          "subject_id": "4662852226355020896",
+          "rating": "7.1"
+        },
+        {
+          "name": "Alya Sometimes Hides Her Feelings in Russian [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/09/211c03eaae48ec4a41e36a29f9a66672.jpg",
+          "slug": "alya-sometimes-hides-her-feelings-in-russian-english-Whi6GTNuok2",
+          "subject_id": "1954689107855130992",
+          "rating": "7.2"
+        },
+        {
+          "name": "Plus-Sized Elf [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/ff04a5728839ca91dfae6f700c845957.jpg",
+          "slug": "plus-sized-elf-english-cIZVbAPbzF3",
+          "subject_id": "3080602217427124304",
+          "rating": "5.1"
+        },
+        {
+          "name": "Dandadan [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/08/f66c1e2e41836503e5fbc0bd8f6fd918.jpg",
+          "slug": "dandadan-english-UqzyWbABic7",
+          "subject_id": "6041603077025711040",
+          "rating": "8.3"
+        },
+        {
+          "name": "Fire Force [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/342ec74888c3aa40b9b7f24f8130c25e.jpg",
+          "slug": "fire-force-english-ggYxtwzrbZ7",
+          "subject_id": "6703356682917365992",
+          "rating": "7.6"
+        },
+        {
+          "name": "Gachiakuta [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/08/03/0e96c67dabd5be86e9f9fff7ccb2ebf7.jpg",
+          "slug": "gachiakuta-english-O1SzWSE2vH1",
+          "subject_id": "1428171996206190096",
+          "rating": "8.0"
+        },
+        {
+          "name": "Wind Breaker [English]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/04/f6cf84d8851149b9f6ba97dc4bd2ee7d.jpg",
+          "slug": "wind-breaker-english-6zSwyWEDTv",
+          "subject_id": "431798057366340792",
+          "rating": "7.4"
+        }
+      ]
     },
     {
       "section": "Romantic Movie",
-      "count": 0,
-      "items": []
+      "count": 20,
+      "items": [
+        {
+          "name": "Parivarik ManuRanjan",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/13/a5e5a52eaf04ad9d2eeed6c4ef3b8fb6.jpg",
+          "slug": "parivarik-manuranjan-qLh7s24axR1",
+          "subject_id": "1564005621899354120",
+          "rating": "6.7"
+        },
+        {
+          "name": "Titanic",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/27/230959923bb04800208b0817abb8247c.jpg",
+          "slug": "titanic-m7a9yt0abq6",
+          "subject_id": "5390197429792821032",
+          "rating": "8.0"
+        },
+        {
+          "name": "Drawn Together",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/17/add1d5f6ba23ecabea196cdc3815dc15.jpg",
+          "slug": "drawn-together-8kkUga41v1a",
+          "subject_id": "8413303046729520304",
+          "rating": "5.4"
+        },
+        {
+          "name": "The Last Sunrise",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/22/55626c457b0bcf01b4087761dfd4416e.jpg",
+          "slug": "the-last-sunrise-a7PGMx5VlH6",
+          "subject_id": "5622677105902242520",
+          "rating": "5.6"
+        },
+        {
+          "name": "Perfect Liars",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/01/f0f4ef118f592a4d584ee19b9c728035.jpg",
+          "slug": "perfect-liars-MsehHH7JZ66",
+          "subject_id": "5130496371220431160",
+          "rating": "5.3"
+        },
+        {
+          "name": "Ishqnama",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/07/7112ae81cb0946307a0053967822b985.jpg",
+          "slug": "ishqnama-iLNwXipTIH8",
+          "subject_id": "7306291739261033576",
+          "rating": "8.7"
+        },
+        {
+          "name": "Your Heart Will Be Broken",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/19/53dcc9ef20b2d17f807c79b5c00601e6.jpg",
+          "slug": "your-heart-will-be-broken-Sd9JnEVRmr7",
+          "subject_id": "6245590300333851720",
+          "rating": "4.9"
+        },
+        {
+          "name": "Cocktail 2",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/10/3a456ccd45abe4afd2fa415225a2587e.jpg",
+          "slug": "cocktail-2-2VSGv54vCFa",
+          "subject_id": "8956420533395120168",
+          "rating": "6.4"
+        },
+        {
+          "name": "Drive - The Pretenders",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/27/6aa66876c524133b736dc42677c15f0b.jpg",
+          "slug": "drive-the-pretenders-qtYKtDToNx",
+          "subject_id": "457510200132752976",
+          "rating": "6.3"
+        },
+        {
+          "name": "Your Fault: London",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/14/48652651087f4970541e9663ea032a77.jpg",
+          "slug": "your-fault-london-k8ttUwkRTC4",
+          "subject_id": "3883803269768134800",
+          "rating": "6.0"
+        },
+        {
+          "name": "Ishqan De Lekhe",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/02/12/03a23f1e961fec5f7949aa977d90e124.jpg",
+          "slug": "ishqan-de-lekhe-6hFaSEKLHc7",
+          "subject_id": "6047097390316800728",
+          "rating": "6.5"
+        },
+        {
+          "name": "Office Romance",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/05/22/df954872d885cb662863000e24fc3c5f.jpg",
+          "slug": "office-romance-GtaoOBHewg",
+          "subject_id": "223632047775042264",
+          "rating": "6.2"
+        },
+        {
+          "name": "Clashing Through the Snow",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/4b3a8c17a9213489812eee033742d6d8.jpg",
+          "slug": "clashing-through-the-snow-AQVuXiHnhf2",
+          "subject_id": "1885450268641216864",
+          "rating": "5.7"
+        },
+        {
+          "name": "The Love Hypothesis",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/21/c7784fa0668128d01741fb23154c244f.jpg",
+          "slug": "the-love-hypothesis-8CNfawlQEK8",
+          "subject_id": "7346018858530490728",
+          "rating": "6.1"
+        },
+        {
+          "name": "Always Yours, Never Mine",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/02/d9c795c1fd66668a12facab115aaa56c.jpeg",
+          "slug": "always-yours-never-mine-gkWRWe6sQl1",
+          "subject_id": "1135030828536419464",
+          "rating": "6.2"
+        },
+        {
+          "name": "Sanjog[CAM]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/27/34bd9dedf91168a8c892b44d8e133e77.jpg",
+          "slug": "sanjog-cam-iNapQGfCeP2",
+          "subject_id": "2372181619684827920",
+          "rating": "6.7"
+        },
+        {
+          "name": "One Night Only",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/b8254d781e61039016d17458a16f4952.jpg",
+          "slug": "one-night-only-IUHJgG6Y1a5",
+          "subject_id": "4332297711312601408",
+          "rating": "6.0"
+        },
+        {
+          "name": "The Last Flight",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/29/074edf471bdd4c536f16dd84aede9646.jpg",
+          "slug": "the-last-flight-azf5o0kvWL6",
+          "subject_id": "5684813295421739928",
+          "rating": "5.4"
+        },
+        {
+          "name": "40 Dates and 40 Nights",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/06/12/e1a2bb7ec9a86d87c7b2583ade05fe21.jpg",
+          "slug": "40-dates-and-40-nights-IyIrty839T6",
+          "subject_id": "5782312067034140240",
+          "rating": "7.1"
+        },
+        {
+          "name": "You, Me & Tuscany",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2025/11/19/244d76050c96b950949a71664f60966b.jpg",
+          "slug": "you-me-and-tuscany-McCtrtSG6N7",
+          "subject_id": "6539873844478858840",
+          "rating": "6.5"
+        }
+      ]
     },
     {
       "section": "Action Movie",
-      "count": 0,
-      "items": []
+      "count": 3,
+      "items": [
+        {
+          "name": "Ghost Soldier",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/13/c343f70ee727184f2d22b42d23f9d5cc.jpg",
+          "slug": "ghost-soldier-IuMJnDfvJW9",
+          "subject_id": "8348780675385941912",
+          "rating": "6.8"
+        },
+        {
+          "name": "Spider-Man: Brand New Day[Hindi] [Full movie]",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/14/96467cd43caa97f2aa54b0af4fe2ea8f.jpeg",
+          "slug": "spider-man-brand-new-day-hindi-full-movie-iHD2LTRdEz1",
+          "subject_id": "1321879841695749848",
+          "rating": "7.1"
+        },
+        {
+          "name": "Mirzapur: The Movie",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/29/2312944e45b0b57dc0ae0bf388997eed.jpg",
+          "slug": "mirzapur-the-movie-2Ny79dOZUb3",
+          "subject_id": "2679250766073947680",
+          "rating": "7.2"
+        }
+      ]
     },
     {
       "section": "C-Drama",
-      "count": 0,
-      "items": []
+      "count": 20,
+      "items": [
+        {
+          "name": "The Early Spring",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/06/2f15354c5a7dc0cac36d5201cbaa8ee2.jpg",
+          "slug": "the-early-spring-2LpemdrrJx5",
+          "subject_id": "4653142619558688856",
+          "rating": "8.1"
+        },
+        {
+          "name": "The Missing Piece",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/08/9c2b2314528fefd179e5a9fcab4bc0b8.jpg",
+          "slug": "the-missing-piece-wcuGqrxcSG4",
+          "subject_id": "3937589623030960304",
+          "rating": "6.0"
+        },
+        {
+          "name": "Pursuit of Jade",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/08/18/5927048089774b2cbf38582557b0ad88.jpg",
+          "slug": "pursuit-of-jade-qxivBFb2dP9",
+          "subject_id": "8246931834194540632",
+          "rating": "8.7"
+        },
+        {
+          "name": "Return of the Queen",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2025/09/24/f4f7937a126ded854db74183bdf2ad5e.jpeg",
+          "slug": "return-of-the-queen-A8nwxU1nz41",
+          "subject_id": "901170721483817280",
+          "rating": "6.9"
+        },
+        {
+          "name": "Bittersweet Love",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/07/02/fda829f4d6d664241c1988cf5956c88a.jpg",
+          "slug": "bittersweet-love-C3yFlNXBV1",
+          "subject_id": "26116168729645968",
+          "rating": "6.4"
+        },
+        {
+          "name": "Love's Ambition",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/07/25eab9fff0d650f0c3dcacc972a9087b.jpg",
+          "slug": "loves-ambition-4OOhkh844z3",
+          "subject_id": "2992584043880925824",
+          "rating": "7.4"
+        },
+        {
+          "name": "Dangerous Love",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2025/08/26/858a66664e511c57ab762630ec167bc0.jpeg",
+          "slug": "dangerous-love-mv2J83KD1e9",
+          "subject_id": "7743571803226159192",
+          "rating": "7.1"
+        },
+        {
+          "name": "Blue Lips",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/22/32c3670d9abec33ea7a4c4156af33725.jpg",
+          "slug": "blue-lips-U0sW7X4tOC6",
+          "subject_id": "5561224897441025640",
+          "rating": "6.7"
+        },
+        {
+          "name": "Speed and Love",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/d8d34d13ed097b7f9ae97d8fb4456cab.jpg",
+          "slug": "speed-and-love-0unmu4haob3",
+          "subject_id": "2672082398011179152",
+          "rating": "8.1"
+        },
+        {
+          "name": "The Last Oath",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/13/c678c61bd22c447c150985fca825b2c8.jpg",
+          "slug": "the-last-oath-Ii0Nxna7KB",
+          "subject_id": "510941087943609392",
+          "rating": "8.7"
+        },
+        {
+          "name": "Love for You",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/74e38b1b3b7ef4a62706c970fcc4a839.jpg",
+          "slug": "love-for-you-Wr1JpQWzdu1",
+          "subject_id": "1248376982572777584",
+          "rating": "7.6"
+        },
+        {
+          "name": "undercover billionaire dad",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2025/11/05/229296be9097462bc448d1765b62db66.jpeg",
+          "slug": "undercover-billionaire-dad-OVCmqWZ1X64",
+          "subject_id": "3451309088934709768",
+          "rating": "6.6"
+        },
+        {
+          "name": "Kiss or Kill",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/29/4950bc63d50548279129c447bd9019aa.jpg",
+          "slug": "kiss-or-kill-g6b1rqcDPe3",
+          "subject_id": "2718690703428704920",
+          "rating": "6.7"
+        },
+        {
+          "name": "Love Beyond the Grave",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/07/5ed8cf8bcbcbe59d4a8f17da33f4a20b.jpg",
+          "slug": "love-beyond-the-grave-AIdtfnTbrF3",
+          "subject_id": "3078855711925908328",
+          "rating": "7.6"
+        },
+        {
+          "name": "Love After Addiction",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/02/07/d6bbf12d995e91aa486845d12a2f4688.jpg",
+          "slug": "love-after-addiction-qpkDlolcvW5",
+          "subject_id": "4988459866785204944",
+          "rating": "7.0"
+        },
+        {
+          "name": "Never-Ending Summer",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/29/f49102dfc26dd948334ad98d953d29ab.jpg",
+          "slug": "never-ending-summer-izBmxxpe4v8",
+          "subject_id": "7134968723638998176",
+          "rating": "7.7"
+        },
+        {
+          "name": "Whispers of Fate",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/4e750df96f708ccc53f6617b2dfc91cd.jpg",
+          "slug": "whispers-of-fate-Au61IEQX2g8",
+          "subject_id": "6931635758067860408",
+          "rating": "8.4"
+        },
+        {
+          "name": "A Splendid Match",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/05/03/ff90ca569a6c547b6d1502839e3c5f21.jpg",
+          "slug": "a-splendid-match-CDoxsxGHmd4",
+          "subject_id": "3538136916589696656",
+          "rating": "6.1"
+        },
+        {
+          "name": "A Winter Sun Wakes the Wind in Spring Hills' Dream",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/27/b10841001c9844928187fe29f58f1166.jpg",
+          "slug": "a-winter-sun-wakes-the-wind-in-spring-hills-dream-MIoU6MvmcI7",
+          "subject_id": "6473426730786111640",
+          "rating": "8.2"
+        },
+        {
+          "name": "The Shadow Sovereign",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/07/28/6d7d612b8bb59f78b7f991a4c163b2c4.jpg",
+          "slug": "the-shadow-sovereign-wOJhoxjCsm9",
+          "subject_id": "7857758650939992456",
+          "rating": "6.7"
+        }
+      ]
     },
     {
       "section": "💓Romance 💓",
@@ -2684,7 +3641,7 @@
         },
         {
           "name": "Sidelined 2: Intercepted",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/26/a54831f56a5756ec32ea71a928b7859f.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/26/a54831f56a5756ec32ea71a928b7859f.jpg",
           "slug": "sidelined-2-intercepted-6VDaxQM1kg9",
           "subject_id": "7774660775821954096",
           "rating": "5.3"
@@ -2698,7 +3655,7 @@
         },
         {
           "name": "Wicker",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/24/c3dad0b05afdbb0acf910428bebfb070.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/24/c3dad0b05afdbb0acf910428bebfb070.jpg",
           "slug": "wicker-SvW7RZVrCH9",
           "subject_id": "8144184316193558488",
           "rating": "7.4"
@@ -2719,7 +3676,7 @@
         },
         {
           "name": "Guarding Stars ",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/06/ef68973d8a6099f442cffae859716040.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/436a57f0592bfb4c828a4354cc6c7f70.jpg",
           "slug": "guarding-stars-8MitVwcX3v5",
           "subject_id": "4617010019622704664",
           "rating": "6.1"
@@ -2754,35 +3711,35 @@
         },
         {
           "name": "You+Me - Against the World [English]",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/55b435d4149994a5e19f947ff04f9072.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/09/55b435d4149994a5e19f947ff04f9072.jpg",
           "slug": "you-me-against-the-world-english-8iZF6nIFoe1",
           "subject_id": "1034205646629007888",
           "rating": "4.8"
         },
         {
           "name": "One Night Only",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/09/b8254d781e61039016d17458a16f4952.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/09/b8254d781e61039016d17458a16f4952.jpg",
           "slug": "one-night-only-IUHJgG6Y1a5",
           "subject_id": "4332297711312601408",
           "rating": "6.0"
         },
         {
           "name": "Drawn Together [English]",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/10/17/3ddfc4947f0385300abfb5950a8edff7.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/17/3ddfc4947f0385300abfb5950a8edff7.jpg",
           "slug": "drawn-together-english-SveJzNvP0h2",
           "subject_id": "1908910611593841624",
           "rating": "5.4"
         },
         {
           "name": "The Last Sunrise",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/09/22/55626c457b0bcf01b4087761dfd4416e.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/22/55626c457b0bcf01b4087761dfd4416e.jpg",
           "slug": "the-last-sunrise-a7PGMx5VlH6",
           "subject_id": "5622677105902242520",
           "rating": "5.6"
         },
         {
           "name": "Camp Rock 3",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/29/7b194b8df9aa766794437aba798977bc.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/29/7b194b8df9aa766794437aba798977bc.jpg",
           "slug": "camp-rock-3-Uapqb8FpeS6",
           "subject_id": "5769946006859171496",
           "rating": "5.1"
@@ -2844,42 +3801,42 @@
         },
         {
           "name": "The Sea God's Disguise: Fishing for Love",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/10/22/e05c526f6c7edcc559af3e96b31d42db.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/22/e05c526f6c7edcc559af3e96b31d42db.jpg",
           "slug": "the-sea-gods-disguise-fishing-for-love-wQaL9c8VvM8",
           "subject_id": "7371144822012766712",
           "rating": "8.0"
         },
         {
           "name": "The Dragon King's Forbidden Maid",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/10/22/59e72bc2b5a057f30d03c17cba885840.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/22/59e72bc2b5a057f30d03c17cba885840.jpg",
           "slug": "the-dragon-kings-forbidden-maid-ouPf9kdHip8",
           "subject_id": "7056904398794384768",
           "rating": "7.9"
         },
         {
           "name": "Thirty Days with the Mafia Boss",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/09/bab22b991d20063d9be00546c05d56ca.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/09/bab22b991d20063d9be00546c05d56ca.jpg",
           "slug": "thirty-days-with-the-mafia-boss-4SuNuIoGxi5",
           "subject_id": "4447518922442792808",
           "rating": "7.2"
         },
         {
           "name": "Surf God's Revenge",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/10/24/6302e839d4b6dc9226bfd86499c60610.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/24/6302e839d4b6dc9226bfd86499c60610.jpg",
           "slug": "surf-gods-revenge-WhK9Y8K70M",
           "subject_id": "649807426551696520",
           "rating": "7.1"
         },
         {
           "name": "After the Alpha's Cruel Trials",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/10/28/c39412186fca4e8d724b48cefc1049af.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/28/c39412186fca4e8d724b48cefc1049af.jpg",
           "slug": "after-the-alphas-cruel-trials-ezepj8mMvFa",
           "subject_id": "8954953045075447720",
           "rating": "7.2"
         },
         {
           "name": "F-Rank Tamer, S-Rank Monster",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/11/07/04724d726a8f9d8143faebd446c21493.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/11/07/04724d726a8f9d8143faebd446c21493.jpg",
           "slug": "f-rank-tamer-s-rank-monster-KhVS67ULq02",
           "subject_id": "1684444277696249984",
           "rating": "7.2"
@@ -2927,14 +3884,14 @@
         },
         {
           "name": "Power Book III: Raising Kanan",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/06/1167877830973c9bfb3235a80bd3f51d.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/09/879639c273e4cd7f5650cc5bb1157b70.jpg",
           "slug": "power-book-iii-raising-kanan-u5VE8tVK705",
           "subject_id": "4198190468661924632",
           "rating": "7.7"
         },
         {
           "name": "Diarra from Detroit",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/01/71041259cc1006ede937624d6dd5d52b.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/01/71041259cc1006ede937624d6dd5d52b.jpg",
           "slug": "diarra-from-detroit-etToo06wv76",
           "subject_id": "5137437377136395312",
           "rating": "7.7"
@@ -2948,35 +3905,35 @@
         },
         {
           "name": "Nemesis",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/07/332aea88f5523d78b44b0ee9de64ceba.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/07/332aea88f5523d78b44b0ee9de64ceba.jpg",
           "slug": "nemesis-wuLVrh9b2v3",
           "subject_id": "2938023725700135592",
           "rating": "6.1"
         },
         {
           "name": "Divorced Sistas",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/08/18/b09bb2fcdd577f078b6c5b02d2dc2601.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/08/18/b09bb2fcdd577f078b6c5b02d2dc2601.jpg",
           "slug": "divorced-sistas-eVJcGKrJyT9",
           "subject_id": "8305817665478836816",
           "rating": "6.4"
         },
         {
           "name": "Zatima",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/10/09/585297a9693c90b5bf993ba65e8258e1.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/10/09/585297a9693c90b5bf993ba65e8258e1.jpg",
           "slug": "zatima-YayVf8LklP",
           "subject_id": "695049665544344344",
           "rating": "6.7"
         },
         {
           "name": "The Family Business",
-          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/12/03/2d337fa060a8eec8c8cd140d164f3dcf.jpg",
+          "poster_url": "https://pbcdn.aoneroom.com/image/2026/12/03/2d337fa060a8eec8c8cd140d164f3dcf.jpg",
           "slug": "the-family-business-O5KYeex1tT4",
           "subject_id": "4108074495649403936",
           "rating": "7.0"
         },
         {
           "name": "BMF",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/09/08/5491f2c2ef0e4ea7b4e5ebc2cfd0b8c1.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/09/08/5491f2c2ef0e4ea7b4e5ebc2cfd0b8c1.jpg",
           "slug": "bmf-qXPfEZglmk9",
           "subject_id": "7829314425252631320",
           "rating": "7.4"
@@ -2990,7 +3947,7 @@
         },
         {
           "name": "Snowfall",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2026/01/27/bd0959b7ce517e11ee5a4294e987317c.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2026/01/27/bd0959b7ce517e11ee5a4294e987317c.jpg",
           "slug": "snowfall-6JvIRkxS4b",
           "subject_id": "149973373144159000",
           "rating": "8.5"
@@ -3004,7 +3961,7 @@
         },
         {
           "name": "Ambitions",
-          "poster_url": "https://pbcdn.aoneroom.com/image/2022/11/03/6b6d9ca887b5286a20bd30e5b8ce70be.jpg",
+          "poster_url": "https://pbcdnw.aoneroom.com/image/2022/11/03/6b6d9ca887b5286a20bd30e5b8ce70be.jpg",
           "slug": "ambitions-MEqfTL78Yu6",
           "subject_id": "5455037812326159392",
           "rating": "5.8"
